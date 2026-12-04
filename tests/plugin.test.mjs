@@ -118,6 +118,19 @@ test('the format catches a broken record', () => {
   assert.ok(validate(schema, noFrame).length);
 });
 
+test('the format allows 1.x minor versions and extensions while rejecting 2.0 and typos', () => {
+  const d = JSON.parse(read('examples/heating-system/decision.json'));
+  assert.deepEqual(validate(schema, { ...d, schemaVersion: '1.0' }), []);
+  assert.deepEqual(validate(schema, { ...d, schemaVersion: '1.1' }), []);
+  assert.deepEqual(validate(schema, { ...d, schemaVersion: '1.1', extensions: { custom: true, nested: { a: 1 } } }), []);
+  assert.ok(validate(schema, { ...d, schemaVersion: '2.0' }).length);
+  assert.ok(validate(schema, { ...d, schemaVersion: '1' }).length);
+  assert.ok(validate(schema, { ...d, schemaVersion: '1.0.0' }).length);
+  assert.ok(validate(schema, { ...d, extra: 1 }).length);
+  assert.ok(validate(schema, { ...d, extensions: 'not-an-object' }).length);
+  assert.ok(validate(schema, { ...d, extensions: [] }).length);
+});
+
 test('the board needs nothing from outside and never writes markup from a record', () => {
   const b = read('assets/board.html');
   assert.doesNotMatch(b, /innerHTML|outerHTML|insertAdjacentHTML|document\.write|eval\(/);
@@ -183,6 +196,27 @@ test('the board draws what is missing in plain words', () => {
   }
   const text = drawn(sparse);
   for (const t of ['No reason was recorded.', 'Nobody is watching for this yet', 'Nobody gave a reason']) assert.ok(text.includes(t), t);
+});
+
+test('the board draws 1.1 records and ignores extensions cleanly', () => {
+  const extended = { ...sparse, schemaVersion: '1.1', extensions: { custom: true } };
+  assert.deepEqual(validate(schema, extended), []);
+  const text = drawn(extended);
+  assert.doesNotMatch(text, /undefined|NaN|\bnull\b|\[object/);
+  assert.ok(text.includes('Sparse record'));
+  assert.ok(!text.includes('custom'));
+});
+
+test('commit and board guidance designate decision.json as committed and keep board.html uncommitted', () => {
+  const commit = read('skills/judgement-decide/references/commit.md');
+  const board = read('skills/judgement-board/SKILL.md');
+  assert.match(commit, /decision\.json/);
+  assert.match(commit, /board\.html/);
+  assert.match(commit, /gitignore|uncommitted|untracked/i);
+  assert.match(board, /decision\.json/);
+  assert.match(board, /commit/i);
+  assert.match(board, /gitignore|uncommitted|untracked/i);
+  assert.match(board, /assets\/board\.html/);
 });
 
 test('the infographic names every stage in order and loads nothing', () => {

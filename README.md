@@ -28,18 +28,26 @@ you can stop and pick up later.
 ```text
 docs/agent-judgement/
   2026-09-02-heating-system/     the date it started, then its title
-    decision.json                the record: one file, one published format
-    board.html                   the picture: opens with a double click, works offline
+    decision.json                the committed record: one file, one published format
 ```
 
-Look at two: a library choosing its heating ([record](examples/heating-system/decision.json),
-[board](examples/heating-system/board.html)), and a factory that depends on one foundry, marked a year
-later ([record](examples/one-foundry/decision.json), [board](examples/one-foundry/board.html)).
-Download a board and open it.
+`decision.json` (plus any gathered notes or optional plain Markdown summary) is the committed work
+product. To view it as an illustrated board without committing duplicated HTML copies, open the
+plugin's [board.html](assets/board.html) in any browser and drop or pick `decision.json`, or
+generate a local preview on demand while gitignoring `docs/agent-judgement/**/board.html` (or
+writing the preview outside tracked folders).
 
-The record follows [a JSON Schema](schema/decision.schema.json), so any tool can read it. It keeps
-each person's first view, the options that were set aside and why, what is known and what is
-assumed, the objections that still stand, what you expect to happen, and what did.
+Look at two self-contained examples: a library choosing its heating
+([record](examples/heating-system/decision.json), [board](examples/heating-system/board.html)), and
+a factory that depends on one foundry, marked a year later
+([record](examples/one-foundry/decision.json), [board](examples/one-foundry/board.html)). Download a
+board and open it.
+
+The record follows [a JSON Schema](schema/decision.schema.json), so any tool can read it. Backward-compatible
+`1.x` minor versions add only optional core fields and custom fields belong in top-level
+`extensions`, so historical records stay valid as the format evolves. It keeps each person's first
+view, the options that were set aside and why, what is known and what is assumed, the objections
+that still stand, what you expect to happen, and what did.
 
 ## What you might ask it for
 

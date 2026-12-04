@@ -1,9 +1,13 @@
 # The record
 
 One folder per decision, within the project:
-`docs/agent-judgement/yyyy-mm-dd-judgement-title/`. It holds `decision.json`,
-`board.html` and anything gathered for the decision, such as quotes, sketches or test results. The date
-is `created` and the title is `id`. The folder keeps its name when the decision is reviewed. The format is
+`docs/agent-judgement/yyyy-mm-dd-judgement-title/`. Its committed work product is `decision.json`,
+plus anything gathered for the decision (such as quotes, sketches or test results) and an optional
+plain Markdown summary. Keep `board.html` uncommitted: open the plugin's
+[board.html](../../../assets/board.html) directly and drop or pick `decision.json`, or generate a
+local preview on demand while gitignoring `docs/agent-judgement/**/board.html` (or writing the
+preview outside tracked folders). The date is `created` and the title is `id`. The folder keeps its
+name when the decision is reviewed. The format is
 [decision.schema.json](../../../schema/decision.schema.json); a full example is
 [heating-system](../../../examples/heating-system/decision.json). Read the example once before
 writing your first record.
@@ -34,4 +38,7 @@ Start with this and fill it in as you go:
   question goes away.
 - **What nobody said goes in `gaps`.** Leave the field out and name the gap, such as "Nobody gave a
   reason for setting the app aside". Never write a likely reason for them.
+- **`schemaVersion` and `extensions`:** New records write `"schemaVersion": "1.0"`. The format
+  accepts backward-compatible `1.x` minor versions (additive optional core fields) and puts custom
+  or unstandardized fields under top-level `extensions`, keeping core typo checks intact.
 - Leave out a section that has nothing in it.

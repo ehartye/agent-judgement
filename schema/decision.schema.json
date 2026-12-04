@@ -19,7 +19,9 @@
   "additionalProperties": false,
   "properties": {
     "schemaVersion": {
-      "const": "1.0"
+      "type": "string",
+      "pattern": "^1\\.[0-9]+$",
+      "description": "Minor 1.x format version. New records write \"1.0\"; additive optional core fields keep older 1.x records valid."
     },
     "id": {
       "type": "string",
@@ -847,6 +849,11 @@
           }
         }
       }
+    },
+    "extensions": {
+      "type": "object",
+      "additionalProperties": true,
+      "description": "Optional custom or unstandardized fields kept apart from core keys so typos in core fields are still caught."
     }
   },
   "$defs": {
