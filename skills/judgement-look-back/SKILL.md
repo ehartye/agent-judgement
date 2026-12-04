@@ -37,12 +37,18 @@ towards the answer.
 8. Set `review.doneAt` and `status: "reviewed"`, and add an event.
 
 Write only to `forecasts[].cameTrue` and `note`, `reopenIf[].seen`, `review`, `status`, `updated` and
-new `events`. Leave every other field as it was.
+new `events`. Leave every other field as it was, including the record's existing `schemaVersion` and
+any top-level `extensions`. Because `1.x` minor updates add only optional core fields and custom
+fields belong in `extensions`, historical `1.x` records stay valid without rewriting them on
+look-back.
 
 ## Then
 
 If a reopening sign has been seen, ask whether to reopen. If yes, start a new decision with
-judgement-decide whose `whyNow` is that sign. Refresh the board with judgement-board.
+judgement-decide whose `whyNow` is that sign. Commit the updated `decision.json` and keep
+`board.html` uncommitted; if they want to view the updated board, use judgement-board to open it in
+the plugin's `assets/board.html` or regenerate an uncommitted local preview (with
+`docs/agent-judgement/**/board.html` gitignored or written outside tracked folders).
 
 With three or more reviewed decisions, offer to compare them: average score, whether they run too
 sure or not sure enough, and the objection that most often came true.

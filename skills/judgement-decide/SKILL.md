@@ -1,6 +1,6 @@
 ---
 name: judgement-decide
-description: Guides a person or a few people through a decision that matters, from the question to a commitment, and keeps one JSON record and an illustrated board. Use when someone says "help me decide", "help us decide", "we need to choose between", "should we", "which option should we pick", "I can't make up my mind", "let's work through this decision", "continue the decision", or asks for a decision record. Use it for choices with real consequences, such as strategy, design direction, spending, hiring, buying or building, joining two organisations, or picking among new ideas. Not for facts with one right answer, for reviewing code or a document, or for a quick gut check on an idea.
+description: Guides a person or a few people through a decision that matters, from the question to a commitment, and keeps one JSON record you can view as an illustrated board. Use when someone says "help me decide", "help us decide", "we need to choose between", "should we", "which option should we pick", "I can't make up my mind", "let's work through this decision", "continue the decision", or asks for a decision record. Use it for choices with real consequences, such as strategy, design direction, spending, hiring, buying or building, joining two organisations, or picking among new ideas. Not for facts with one right answer, for reviewing code or a document, or for a quick gut check on an idea.
 ---
 
 # Decide
@@ -63,5 +63,8 @@ what to find, how, who and by when.
 
 ## Finish a session
 
-Draw the board with judgement-board. Say where the decision stands in two sentences and name the
-one next thing, with its owner and date.
+Keep `decision.json` (plus any gathered notes or optional plain Markdown summary) as the committed
+work product. Offer to view the board with judgement-board — either by opening the plugin's
+`assets/board.html` directly and loading `decision.json`, or by generating an uncommitted local
+preview (with `docs/agent-judgement/**/board.html` gitignored or written outside tracked folders).
+Say where the decision stands in two sentences and name the one next thing, with its owner and date.

@@ -5,23 +5,35 @@ description: Draws an illustrated, self-contained HTML board from a decision rec
 
 # Board
 
-Turn a `decision.json` in `docs/agent-judgement/yyyy-mm-dd-judgement-title/` into a `board.html` beside
-it, one file that opens anywhere.
+View or render a `decision.json` in `docs/agent-judgement/yyyy-mm-dd-judgement-title/` as an
+illustrated board that works offline in any browser.
 
-1. Read the record. Fix anything that does not match
-   [the format](../../schema/decision.schema.json), such as a reference to an id that does not exist,
-   and say what you fixed. Never change what people said.
-2. Copy [board.html](../../assets/board.html) into the same folder as `board.html`.
-3. In the copy, replace `null` in
-   `<script type="application/json" id="record">null</script>` with the whole record.
-   Write every `<` inside the record as `\u003c`. Change nothing else in the file.
-4. Tell them the path and that it opens with a double click. Offer to open it.
+`decision.json` (plus any gathered notes or optional plain Markdown summary) is the committed work
+product. Keep `board.html` uncommitted so projects do not commit duplicated viewer copies into
+decision folders.
 
-Make the copy with a file command and the insertion with an edit, so the template's own text is never
-retyped.
+First, read `decision.json` and check it against [the format](../../schema/decision.schema.json),
+such as references to an id that does not exist. Fix structural mistakes and say what you fixed,
+never changing what people said. The schema accepts any `1.x` minor version (additive optional core
+fields keep older records valid) and puts custom fields under top-level `extensions`, which the
+viewer cleanly ignores.
 
-The blank template also works alone: open `assets/board.html` and drop a `decision.json` on it.
+Offer two clean ways to view the board:
 
-Someone who wants a page to read in a chat or a document gets a short Markdown summary instead:
-question, choice and reason, what was given up, standing objections, forecasts with dates, and what
-would reopen it.
+1. **Open the plugin viewer directly (preferred).** Open [board.html](../../assets/board.html) in a
+   browser and drop or pick `decision.json`. No extra file is written to the project.
+2. **Generate an uncommitted local preview on demand.** When someone wants a standalone file to
+   double-click or print:
+   - Put the preview outside tracked folders, or add `docs/agent-judgement/**/board.html` to
+     `.gitignore` before writing `board.html` beside `decision.json` so `git add docs/agent-judgement`
+     never commits viewer copies.
+   - Copy [board.html](../../assets/board.html) with a file command so the template's own text is
+     never retyped.
+   - In the copy, replace `null` in `<script type="application/json" id="record">null</script>`
+     with the whole record using an edit. Write every `<` inside the record as `\u003c`. Change
+     nothing else in the file.
+   - Tell them the path and that it opens with a double click. Offer to open it.
+
+Someone who wants a page to read in a chat or commit as plain text gets a short Markdown summary
+instead: question, choice and reason, what was given up, standing objections, forecasts with dates,
+and what would reopen it.
