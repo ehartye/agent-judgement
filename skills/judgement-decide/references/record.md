@@ -12,17 +12,24 @@ name when the decision is reviewed. The format is
 [heating-system](../../../examples/heating-system/decision.json). Read the example once before
 writing your first record.
 
-Start with this and fill it in as you go:
+This example shows a record after Frame. Use the actual dates, question, participants and
+depth. If required details are missing, ask for them and keep partial notes in chat until
+the record passes the schema check.
 
 ```json
 {
   "schemaVersion": "1.0",
-  "id": "short-name",
-  "title": "A few words",
+  "id": "website",
+  "title": "Website repairs",
   "status": "open",
   "created": "2026-01-31",
   "updated": "2026-01-31",
-  "frame": { "question": "", "deciders": [], "undo": { "class": "costly" }, "depth": "standard" },
+  "frame": {
+    "question": "How should we fix the website?",
+    "deciders": [{ "name": "Sam", "part": "decides" }],
+    "undo": { "class": "costly" },
+    "depth": "standard"
+  },
   "takes": [], "criteria": [], "options": [], "evidence": [], "events": []
 }
 ```
@@ -41,4 +48,4 @@ Start with this and fill it in as you go:
 - **`schemaVersion` and `extensions`:** New records write `"schemaVersion": "1.0"`. The format
   accepts backward-compatible `1.x` minor versions (additive optional core fields) and puts custom
   or unstandardized fields under top-level `extensions`, keeping core typo checks intact.
-- Leave out a section that has nothing in it.
+- Omit empty optional sections. Keep required arrays even when empty.

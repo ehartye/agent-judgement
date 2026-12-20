@@ -22,7 +22,7 @@ without installing the plugin.
 ## Install from the Hartye marketplace
 
 Check the [Hartye catalog](https://github.com/ehartye/hartye-claude-plugins) for
-`agent-judgement` version 0.2.1 or later. If it hasn't appeared yet, use the source
+`agent-judgement` version 0.2.2 or later. If it hasn't appeared yet, use the source
 instructions below.
 
 In Claude Code, run
@@ -51,6 +51,13 @@ From the project where you want to keep the decision, load the plugin for this s
 ```sh
 claude --plugin-dir "/path/to/agent-judgement-main"
 ```
+
+### ChatGPT desktop
+
+Open the extracted repository as a trusted project and restart the app. In the Plugins
+Directory, select **Agent Judgement (local)** and install **Agent Judgement**. Start a
+new chat and try the [example prompt](#start-a-decision). After updating the source,
+restart the app and check the installed copy.
 
 ### Codex CLI
 
@@ -118,6 +125,10 @@ supporting notes you want to retain. Keep the preview outside the repository or 
 
 ## Check the plugin
 
+[plugin.json](plugin.json) declares the portable package and its OpenAI listing.
+Hosts discover all three skills under `skills/`. The [Codex fallback](.codex-plugin/plugin.json)
+keeps the same listing for older clients. This plugin needs no MCP server, sign-in or hooks.
+
 Run the development checks from the source folder with Node.js 24 or later.
 Using the skills and opening the boards require no separate Node.js installation.
 
@@ -130,7 +141,18 @@ With the corresponding CLIs installed, check the source manifests from that same
 ```sh
 claude plugin validate .
 gemini extensions validate .
-agy plugin validate . --strict --json
+agy plugin validate . --json
+```
+
+Antigravity prefers its native manifest for the logo and prompts. With both manifests
+present, it warns that it skips the root one. To check each layout in strict mode,
+run these commands from a Git checkout. They package the last commit.
+
+```sh
+git archive -o agent-judgement-portable.zip HEAD plugin.json .codex-plugin .agents skills assets schema examples README.md LICENSE NOTICE tests/results.md
+agy plugin validate agent-judgement-portable.zip --strict --json
+git archive -o agent-judgement-antigravity.zip HEAD .antigravity-plugin skills assets schema examples README.md LICENSE NOTICE
+agy plugin validate agent-judgement-antigravity.zip --strict --json
 ```
 
 The tests check the manifests, local links, schema, examples and board rendering.

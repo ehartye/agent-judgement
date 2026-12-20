@@ -21,9 +21,8 @@
 Suggest committing `docs/agent-judgement/<folder>/decision.json` (plus any gathered notes or
 optional plain Markdown summary) to version control, so the history is kept by something other than
 you. Treat `decision.json` as the sole committed decision record and keep `board.html` uncommitted:
-either open the plugin's `assets/board.html` directly and load `decision.json`, or add
-`docs/agent-judgement/**/board.html` to `.gitignore` (or write temporary previews outside tracked
-folders) so `git add docs/agent-judgement` never commits duplicated viewer copies.
+open the plugin's `assets/board.html` directly and load `decision.json`, or use judgement-board
+for a local preview. Only commit files or edit `.gitignore` when authorized.
 
 ## If people leave before the end
 
