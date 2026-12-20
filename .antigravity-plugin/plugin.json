@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "agent-judgement",
+  "description": "Compare options, record objections and make forecasts together. Keep a JSON decision record, open an offline board and review what happened later.",
+  "version": "0.2.1",
+  "author": {
+    "name": "Eric Hartye"
+  },
+  "homepage": "https://github.com/ehartye/agent-judgement",
+  "repository": "https://github.com/ehartye/agent-judgement",
+  "license": "MIT",
+  "keywords": [
+    "decision-making",
+    "judgement",
+    "judgment",
+    "decision-record",
+    "forecasting",
+    "premortem"
+  ],
+  "displayName": "Agent Judgement",
+  "logo": "./assets/sage.png",
+  "suggestedPrompts": [
+    "Help us decide whether to rebuild our website or repair it.",
+    "Look back at a decision we made.",
+    "Show me the board for this decision."
+  ]
+}

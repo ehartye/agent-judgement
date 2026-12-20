@@ -1,0 +1,5 @@
+{
+  "name": "agent-judgement",
+  "version": "0.2.1",
+  "description": "Compare options, record objections and make forecasts together. Keep a JSON decision record, open an offline board and review what happened later."
+}

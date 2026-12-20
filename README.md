@@ -1,6 +1,7 @@
 # Agent Judgement
 
-Work through a decision in Claude Code or Codex, then come back to see how it turned out.
+Work through a decision in Claude Code, Codex, Gemini CLI or Antigravity,
+then come back to see how it turned out.
 The agent asks one question at a time and records each person's first view before offering
 its own. You decide what to do. A JSON file keeps the reasons, objections and forecasts
 together, and an offline board shows how you got there.
@@ -18,11 +19,30 @@ without installing the plugin.
 | A library needs heat before winter | Why the team chose a staged upgrade and gave up two winters of savings | [Board](examples/heating-system/board.html) · [JSON](examples/heating-system/decision.json) |
 | A pump maker depends on one foundry | A year later, three of four forecasts came true. Which one missed? | [Board](examples/one-foundry/board.html) · [JSON](examples/one-foundry/decision.json) |
 
+## Install from the Hartye marketplace
+
+Check the [Hartye catalog](https://github.com/ehartye/hartye-claude-plugins) for
+`agent-judgement` version 0.2.1 or later. If it hasn't appeared yet, use the source
+instructions below.
+
+In Claude Code, run
+
+```text
+/plugin install agent-judgement --marketplace ehartye/hartye-claude-plugins
+```
+
+In a terminal with Codex CLI, run
+
+```sh
+codex plugin marketplace add ehartye/hartye-claude-plugins
+codex plugin add agent-judgement@hartye-plugins
+```
+
 ## Install from source
 
 [Download the source ZIP](https://github.com/ehartye/agent-judgement/archive/refs/heads/main.zip)
 and extract it. Substitute the full path to the extracted folder containing this README in the
-commands below. The plugin is unlisted in the shared Hartye marketplace.
+commands below.
 
 ### Claude Code
 
@@ -44,6 +64,26 @@ codex plugin add agent-judgement@judgement-local
 
 Check that `codex plugin list` shows `agent-judgement@judgement-local` as installed and
 enabled. Start a new Codex session in the project where you want to keep the decision.
+
+### Gemini CLI
+
+```sh
+gemini extensions install "/path/to/agent-judgement-main"
+gemini skills list
+```
+
+Check for the three skills listed below and start a new session in your project.
+
+### Antigravity CLI
+
+```sh
+agy plugin install "/path/to/agent-judgement-main"
+agy plugin list
+```
+
+Look for `agent-judgement` and start a new session in your project. Both Google
+hosts use the same three skills and offline viewer. Their checks cover installation
+and discovery. A complete decision conversation on these hosts remains untested.
 
 ## Start a decision
 
@@ -83,6 +123,14 @@ Using the skills and opening the boards require no separate Node.js installation
 
 ```sh
 node --test tests/*.test.mjs
+```
+
+With the corresponding CLIs installed, check the source manifests from that same folder.
+
+```sh
+claude plugin validate .
+gemini extensions validate .
+agy plugin validate . --strict --json
 ```
 
 The tests check the manifests, local links, schema, examples and board rendering.
