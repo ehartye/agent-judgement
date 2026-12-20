@@ -25,13 +25,30 @@ const skills = readdirSync(join(root, 'skills'));
 const examples = readdirSync(join(root, 'examples'));
 const schema = JSON.parse(read('schema/decision.schema.json'));
 
-test('the two manifests agree', () => {
+test('Claude and Codex agree on shared metadata', () => {
   const a = JSON.parse(read('.claude-plugin/plugin.json')), b = JSON.parse(read('.codex-plugin/plugin.json'));
   for (const k of ['name', 'version', 'description', 'license', 'repository']) assert.deepEqual(a[k], b[k], k);
   assert.equal(b.skills, './skills/');
   for (const field of ['displayName', 'shortDescription']) {
     assert.ok(b.interface[field].length > 0 && b.interface[field].length <= 30, field);
   }
+});
+
+test('Google hosts package the same skills and matching listing metadata', () => {
+  const codex = JSON.parse(read('.codex-plugin/plugin.json'));
+  const agy = JSON.parse(read('.antigravity-plugin/plugin.json'));
+  const gemini = JSON.parse(read('gemini-extension.json'));
+  for (const host of [agy, gemini]) {
+    for (const field of ['name', 'version', 'description']) {
+      assert.equal(host[field], codex[field], field);
+    }
+  }
+  assert.deepEqual(skills.toSorted(), ['judgement-board', 'judgement-decide', 'judgement-look-back']);
+  assert.equal(agy.displayName, codex.interface.displayName);
+  assert.equal(agy.logo, codex.interface.logo);
+  assert.deepEqual(agy.suggestedPrompts, codex.interface.defaultPrompt);
+  assert.equal(agy.suggestedPrompts.length, 3);
+  for (const prompt of agy.suggestedPrompts) assert.ok(prompt.trim());
 });
 
 test('Codex source install resolves the plugin and matches the README', () => {
