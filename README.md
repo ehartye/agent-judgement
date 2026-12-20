@@ -141,7 +141,18 @@ With the corresponding CLIs installed, check the source manifests from that same
 ```sh
 claude plugin validate .
 gemini extensions validate .
-agy plugin validate . --strict --json
+agy plugin validate . --json
+```
+
+Antigravity prefers its native manifest for the logo and prompts. With both manifests
+present, it warns that it skips the root one. To check each layout in strict mode,
+run these commands from a Git checkout. They package the last commit.
+
+```sh
+git archive -o agent-judgement-portable.zip HEAD plugin.json .codex-plugin .agents skills assets schema examples README.md LICENSE NOTICE tests/results.md
+agy plugin validate agent-judgement-portable.zip --strict --json
+git archive -o agent-judgement-antigravity.zip HEAD .antigravity-plugin skills assets schema examples README.md LICENSE NOTICE
+agy plugin validate agent-judgement-antigravity.zip --strict --json
 ```
 
 The tests check the manifests, local links, schema, examples and board rendering.
