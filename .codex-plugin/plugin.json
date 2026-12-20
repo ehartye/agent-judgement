@@ -1,6 +1,6 @@
 {
   "name": "agent-judgement",
-  "description": "Guided decision making: frame the question, write down where you lean, widen the options, weigh them one thing at a time, test the favourite, commit with a forecast, and come back to learn. Plain files, no runtime.",
+  "description": "Compare options, record objections and make forecasts together. Keep a JSON decision record, open an offline board and review what happened later.",
   "version": "0.2.0",
   "author": { "name": "Eric Hartye" },
   "homepage": "https://github.com/ehartye/agent-judgement",
@@ -10,8 +10,8 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Agent Judgement",
-    "shortDescription": "Make a decision well, and learn from how it turns out.",
-    "longDescription": "A guide for decisions that matter. It works through seven stages with you, keeps one plain JSON record, and draws an illustrated board you can open in any browser.",
+    "shortDescription": "Compare options and review your forecasts.",
+    "longDescription": "Work through a choice one question at a time. Capture first impressions, weigh evidence and save the decision in JSON. Open the offline board to trace the options and compare forecasts with outcomes.",
     "developerName": "Eric Hartye",
     "category": "Productivity",
     "capabilities": ["Read", "Write"],
@@ -19,6 +19,6 @@
     "composerIcon": "./assets/sage-composer.png",
     "brandColor": "#24855a",
     "websiteURL": "https://github.com/ehartye/agent-judgement",
-    "defaultPrompt": ["Help me decide something that matters.", "Look back at a decision we made.", "Show me the board for this decision."]
+    "defaultPrompt": ["Help us decide whether to rebuild our website or repair it.", "Look back at a decision we made.", "Show me the board for this decision."]
   }
 }
