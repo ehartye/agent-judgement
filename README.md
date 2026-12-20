@@ -22,7 +22,7 @@ without installing the plugin.
 ## Install from the Hartye marketplace
 
 Check the [Hartye catalog](https://github.com/ehartye/hartye-claude-plugins) for
-`agent-judgement` version 0.2.1 or later. If it hasn't appeared yet, use the source
+`agent-judgement` version 0.2.2 or later. If it hasn't appeared yet, use the source
 instructions below.
 
 In Claude Code, run
@@ -51,6 +51,13 @@ From the project where you want to keep the decision, load the plugin for this s
 ```sh
 claude --plugin-dir "/path/to/agent-judgement-main"
 ```
+
+### ChatGPT desktop
+
+Open the extracted repository as a trusted project and restart the app. In the Plugins
+Directory, select **Agent Judgement (local)** and install **Agent Judgement**. Start a
+new chat and try the [example prompt](#start-a-decision). After updating the source,
+restart the app and check the installed copy.
 
 ### Codex CLI
 
@@ -117,6 +124,10 @@ supporting notes you want to retain. Keep the preview outside the repository or 
 - [Evidence](skills/judgement-decide/references/evidence.md) and [perspectives](skills/judgement-decide/references/perspectives.md) explain the method and where experts disagree.
 
 ## Check the plugin
+
+[plugin.json](plugin.json) declares the portable package and its OpenAI listing.
+Hosts discover all three skills under `skills/`. The [Codex fallback](.codex-plugin/plugin.json)
+keeps the same listing for older clients. This plugin needs no MCP server, sign-in or hooks.
 
 Run the development checks from the source folder with Node.js 24 or later.
 Using the skills and opening the boards require no separate Node.js installation.

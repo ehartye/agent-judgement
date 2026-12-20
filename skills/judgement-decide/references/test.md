@@ -36,13 +36,14 @@ the two most likely, record the first sign and a guard.
 
 ## 4. Your own view (standard and deep)
 
-Now you may give one. Form it without their leanings: start a fresh subagent with the question,
+If delegation is authorized and available, start a fresh subagent with the question,
 criteria, options and evidence, leave out every take and rating, and ask for its choice, a percentage
-and the fact that would change it. Record it as a take with `actor: "model"`. With no subagent
-available, skip this step. Show it beside the people's first views, with where it differs and why. Its percentage is a note for
-the record. Never let a model's stated confidence settle anything.
+and the fact that would change it. Record it as a take with `actor: "model"`. Show it beside
+the people's first views and explain where it differs and why. Never let a model's stated
+confidence settle anything. Skip this assessment if delegation is unavailable or unauthorized.
 
-For deep decisions, you may also ask a different vendor's model. However many models agree, count about two votes at most.
+For deep decisions, use a different provider only if the user authorized sharing the relevant
+data with that provider. Treat agreement between models as limited evidence.
 
 ## 5. Check that it holds
 

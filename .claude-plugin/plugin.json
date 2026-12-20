@@ -1,7 +1,7 @@
 {
   "name": "agent-judgement",
   "description": "Compare options, record objections and make forecasts together. Keep a JSON decision record, open an offline board and review what happened later.",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "author": { "name": "Eric Hartye" },
   "homepage": "https://github.com/ehartye/agent-judgement",
   "repository": "https://github.com/ehartye/agent-judgement",

@@ -1,5 +1,6 @@
 {
   "name": "judgement-local",
+  "interface": { "displayName": "Agent Judgement (local)" },
   "plugins": [
     {
       "name": "agent-judgement",

@@ -25,46 +25,65 @@ const skills = readdirSync(join(root, 'skills'));
 const examples = readdirSync(join(root, 'examples'));
 const schema = JSON.parse(read('schema/decision.schema.json'));
 
-test('Claude and Codex agree on shared metadata', () => {
-  const a = JSON.parse(read('.claude-plugin/plugin.json')), b = JSON.parse(read('.codex-plugin/plugin.json'));
-  for (const k of ['name', 'version', 'description', 'license', 'repository']) assert.deepEqual(a[k], b[k], k);
-  assert.equal(b.skills, './skills/');
+const plugin = JSON.parse(read('plugin.json'));
+const listing = plugin.extensions['com.openai'].interface;
+
+test('portable manifest uses the Agent Plugins schema and fixed component paths', () => {
+  assert.equal(plugin.$schema, 'https://agent-plugins.org/schemas/1.0.0/plugin.schema.json');
+  assert.equal(plugin.name, 'agent-judgement');
+  assert.match(plugin.version, /^\d+\.\d+\.\d+$/);
+  assert.deepEqual(Object.keys(plugin).sort(), [
+    '$schema', 'author', 'description', 'extensions', 'homepage', 'keywords', 'license', 'name', 'repository', 'version',
+  ]);
+  assert.deepEqual(plugin.extensions, { 'com.openai': { interface: listing } });
+  assert.deepEqual(skills.toSorted(), ['judgement-board', 'judgement-decide', 'judgement-look-back']);
   for (const field of ['displayName', 'shortDescription']) {
-    assert.ok(b.interface[field].length > 0 && b.interface[field].length <= 30, field);
+    assert.ok(listing[field].trim() && listing[field].length <= 30, field);
   }
+  assert.equal(listing.developerName, plugin.author.name);
+  assert.equal(listing.websiteURL, plugin.homepage);
 });
 
-test('Google hosts package the same skills and matching listing metadata', () => {
-  const codex = JSON.parse(read('.codex-plugin/plugin.json'));
+test('Codex fallback and Claude share the portable metadata and assets', () => {
+  const { $schema, extensions, ...metadata } = plugin;
+  assert.deepEqual(JSON.parse(read('.codex-plugin/plugin.json')), {
+    ...metadata, skills: './skills/', interface: listing,
+  });
+  assert.deepEqual(JSON.parse(read('.claude-plugin/plugin.json')), { ...metadata, icon: listing.logo });
+});
+
+test('Google hosts use the same identity and listing', () => {
   const agy = JSON.parse(read('.antigravity-plugin/plugin.json'));
   const gemini = JSON.parse(read('gemini-extension.json'));
   for (const host of [agy, gemini]) {
     for (const field of ['name', 'version', 'description']) {
-      assert.equal(host[field], codex[field], field);
+      assert.equal(host[field], plugin[field], field);
     }
   }
-  assert.deepEqual(skills.toSorted(), ['judgement-board', 'judgement-decide', 'judgement-look-back']);
-  assert.equal(agy.displayName, codex.interface.displayName);
-  assert.equal(agy.logo, codex.interface.logo);
-  assert.deepEqual(agy.suggestedPrompts, codex.interface.defaultPrompt);
-  assert.equal(agy.suggestedPrompts.length, 3);
-  for (const prompt of agy.suggestedPrompts) assert.ok(prompt.trim());
+  assert.equal(agy.displayName, listing.displayName);
+  assert.equal(agy.logo, listing.logo);
+  assert.deepEqual(agy.suggestedPrompts, listing.defaultPrompt);
+  assert.equal(listing.defaultPrompt.length, 3);
+  for (const prompt of listing.defaultPrompt) assert.ok(prompt.trim());
 });
 
-test('Codex source install resolves the plugin and matches the README', () => {
+test('repository marketplace resolves the portable package and matches the README', () => {
   const market = JSON.parse(read('.agents/plugins/marketplace.json'));
-  const plugin = JSON.parse(read('.codex-plugin/plugin.json'));
+  assert.equal(market.name, 'judgement-local');
+  assert.ok(market.interface.displayName.trim());
   assert.equal(market.plugins.length, 1);
-  const entry = market.plugins[0];
+  const [entry] = market.plugins;
   assert.equal(entry.name, plugin.name);
   assert.deepEqual(entry.source, { source: 'local', path: './' });
-  assert.ok(read('README.md').includes(`codex plugin add ${entry.name}@${market.name}`));
+  assert.deepEqual(entry.policy, { installation: 'AVAILABLE', authentication: 'ON_INSTALL' });
+  assert.equal(entry.category, listing.category);
+  const docs = read('README.md');
+  assert.ok(docs.includes(market.interface.displayName));
+  assert.ok(docs.includes(`codex plugin add ${entry.name}@${market.name}`));
 });
 
-test('both listings point to the approved square PNG sizes', () => {
-  const claude = JSON.parse(read('.claude-plugin/plugin.json'));
-  const { logo, composerIcon } = JSON.parse(read('.codex-plugin/plugin.json')).interface;
-  assert.equal(claude.icon, logo);
+test('the listing points to the approved square PNG sizes', () => {
+  const { logo, composerIcon } = listing;
   for (const [file, side] of [[logo, 512], [composerIcon, 128]]) {
     assert.match(file, /^\.\/assets\/[a-z-]+\.png$/);
     const png = readFileSync(join(root, file));
@@ -85,6 +104,7 @@ test('skills are portable: name matches folder, only name and description, descr
     assert.equal(fields.name, s);
     assert.ok(fields.description.length <= 1024, `${s}: ${fields.description.length}`);
     assert.match(fields.description, /Use when/);
+    assert.match(text, /user's explicit instructions take precedence/i, s);
     assert.ok(text.split('\n').length < 500);
     assert.doesNotMatch(text, /[$](\d|ARG)/, `${s} holds an argument placeholder`);
   }
@@ -151,6 +171,12 @@ test('examples match the published format and refer to ids that exist', () => {
     const times = d.events.map((v) => v.at);
     assert.deepEqual(times, [...times].sort(), 'events are in order');
   }
+});
+
+test('the starter record in the skill guide passes the decision schema', () => {
+  const guide = read('skills/judgement-decide/references/record.md');
+  const [, example] = guide.match(/```json\n([\s\S]*?)\n```/);
+  assert.deepEqual(validate(schema, JSON.parse(example)), []);
 });
 
 test('the format catches a broken record', () => {

@@ -6,7 +6,8 @@ Each person writes down where they lean now, before hearing anyone else and befo
    a sentence. Someone with no lean says so and gives the two they are torn between.
 2. Take them separately. With several people at one keyboard, ask them to write on paper first, then
    read them out all at once. With several sessions, collect each alone.
-3. Record every take with `when: "first"` and `independent: true`. Use their words.
+3. Record each take in their words with `when: "first"`. Set `independent` to true only when
+   they wrote it before seeing any other view, false if they saw one, and omit it if unknown.
 4. Show them together only when all are in. Name the widest gap and ask what each person knows that
    the others may not. New facts go into `evidence`.
 
