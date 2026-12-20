@@ -29,6 +29,19 @@ test('the two manifests agree', () => {
   const a = JSON.parse(read('.claude-plugin/plugin.json')), b = JSON.parse(read('.codex-plugin/plugin.json'));
   for (const k of ['name', 'version', 'description', 'license', 'repository']) assert.deepEqual(a[k], b[k], k);
   assert.equal(b.skills, './skills/');
+  for (const field of ['displayName', 'shortDescription']) {
+    assert.ok(b.interface[field].length > 0 && b.interface[field].length <= 30, field);
+  }
+});
+
+test('Codex source install resolves the plugin and matches the README', () => {
+  const market = JSON.parse(read('.agents/plugins/marketplace.json'));
+  const plugin = JSON.parse(read('.codex-plugin/plugin.json'));
+  assert.equal(market.plugins.length, 1);
+  const entry = market.plugins[0];
+  assert.equal(entry.name, plugin.name);
+  assert.deepEqual(entry.source, { source: 'local', path: './' });
+  assert.ok(read('README.md').includes(`codex plugin add ${entry.name}@${market.name}`));
 });
 
 test('both listings point to the approved square PNG sizes', () => {

@@ -1,105 +1,93 @@
 # Agent Judgement
 
-A guide for decisions that matter. It works through a choice with you, keeps one plain record, and
-draws a board you can open in any browser. The people decide. The agent asks good questions, finds
-evidence, argues every side and writes it down.
+Work through a decision in Claude Code or Codex, then come back to see how it turned out.
+The agent asks one question at a time and records each person's first view before offering
+its own. You decide what to do. A JSON file keeps the reasons, objections and forecasts
+together, and an offline board shows how you got there.
 
-Made for Claude Code and Codex. There is nothing to run.
+[Try an example](#try-an-example) · [Install from source](#install-from-source) · [Start a decision](#start-a-decision) · [Check the plugin](#check-the-plugin)
 
-![The seven stages of a decision: Frame, Lean, Widen, Weigh, Test, Commit and Return, drawn as a route map. Options branch at Widen and end where they are set aside; one reaches Commit, and Return loops back to Frame when a reopening sign is seen.](assets/workflow.svg)
+## Try an example
 
-## Use it
+Use **Download raw file** on GitHub to save either board. Open the HTML file in
+a browser with JavaScript enabled. Both include example data and work offline
+without installing the plugin.
 
-Say what you are trying to decide:
+| Example | What to look for | Files |
+| --- | --- | --- |
+| A library needs heat before winter | Why the team chose a staged upgrade and gave up two winters of savings | [Board](examples/heating-system/board.html) · [JSON](examples/heating-system/decision.json) |
+| A pump maker depends on one foundry | A year later, three of four forecasts came true. Which one missed? | [Board](examples/one-foundry/board.html) · [JSON](examples/one-foundry/decision.json) |
 
-> Help us decide whether to rebuild the site or repair the one we have.
+## Install from source
 
-Easy to undo? Aim for ten minutes. Hard to undo? It takes you through all seven stages, and
-you can stop and pick up later.
+[Download the source ZIP](https://github.com/ehartye/agent-judgement/archive/refs/heads/main.zip)
+and extract it. Substitute the full path to the extracted folder containing this README in the
+commands below. The plugin is unlisted in the shared Hartye marketplace.
 
-| Skill | What it does |
-| ----- | ------------ |
-| **judgement-decide** | Takes you from the question to a commitment |
-| **judgement-look-back** | Marks the forecasts, checks the reopening signs, keeps one lesson |
-| **judgement-board** | Draws the board from the record |
+### Claude Code
 
-## What you get
-
-```text
-docs/agent-judgement/
-  2026-09-02-heating-system/     the date it started, then its title
-    decision.json                the committed record: one file, one published format
-```
-
-`decision.json` (plus any gathered notes or optional plain Markdown summary) is the committed work
-product. To view it as an illustrated board without committing duplicated HTML copies, open the
-plugin's [board.html](assets/board.html) in any browser and drop or pick `decision.json`, or
-generate a local preview on demand while gitignoring `docs/agent-judgement/**/board.html` (or
-writing the preview outside tracked folders).
-
-Look at two self-contained examples: a library choosing its heating
-([record](examples/heating-system/decision.json), [board](examples/heating-system/board.html)), and
-a factory that depends on one foundry, marked a year later
-([record](examples/one-foundry/decision.json), [board](examples/one-foundry/board.html)). Download a
-board and open it.
-
-The record follows [a JSON Schema](schema/decision.schema.json), so any tool can read it. Backward-compatible
-`1.x` minor versions add only optional core fields and custom fields belong in top-level
-`extensions`, so historical records stay valid as the format evolves. It keeps each person's first
-view, the options that were set aside and why, what is known and what is assumed, the objections
-that still stand, what you expect to happen, and what did.
-
-## What you might ask it for
-
-| You want | How this does it |
-| -------- | ---------------- |
-| To solve the right problem | Frame comes first and starts from what actually happened |
-| To see the whole system | A short map of who and what it touches, and what helps or hurts what |
-| A better answer than a compromise | Show that two aims truly clash, then try to separate them by time, place, condition, scale or role |
-| Honest uncertainty | Four bins: known, worked out, assumed, not known. "Not enough yet" is a finished result with a plan |
-| Conclusions that have been tested | Both sides of every option, and every objection with a state and the cheapest test |
-| A record of why | One file with the reasons, the dissent, the forecasts and the outcome |
-| A plan people can act on | Steps with owners and gates, and measures with a target |
-| Clear authority | People commit. If nobody present can, the record says who could |
-| Speed | Depth follows how hard the choice is to undo |
-
-There are [starting points](skills/judgement-decide/references/starters.md) for joining two
-organisations, choosing technology to back, finding a message, unsticking a programme, picking new
-ventures, rolling out across places, and choosing a design.
-
-## Why it works this way
-
-Many steps trace to a study, a standard or a stated expert view:
-[sources for many steps](skills/judgement-decide/references/evidence.md). Where schools of thought
-disagree, the guide says when to use each:
-[perspectives](skills/judgement-decide/references/perspectives.md).
-
-## Install
-
-**Claude Code**
-
-```text
-/plugin marketplace add ehartye/hartye-claude-plugins
-/plugin install agent-judgement@hartye-plugins
-```
-
-**Codex**
+From the project where you want to keep the decision, load the plugin for this session.
 
 ```sh
-codex plugin marketplace add ehartye/hartye-claude-plugins
-codex plugin add agent-judgement@hartye-plugins
+claude --plugin-dir "/path/to/agent-judgement-main"
 ```
 
-To try a clone in Claude Code, start it with `claude --plugin-dir path/to/agent-judgement`.
+### Codex CLI
 
-## Check it
+The source folder contains a local marketplace for this plugin. Keep the folder in place
+and run these commands in a terminal.
+
+```sh
+codex plugin marketplace add "/path/to/agent-judgement-main"
+codex plugin add agent-judgement@judgement-local
+```
+
+Check that `codex plugin list` shows `agent-judgement@judgement-local` as installed and
+enabled. Start a new Codex session in the project where you want to keep the decision.
+
+## Start a decision
+
+> Help us decide whether to rebuild our website or repair the one we have.
+
+Expect a question about what prompted the choice. For an easy-to-reverse decision, the
+guide aims for ten minutes using Frame, Lean and Commit. Harder choices use all seven
+stages. If evidence is missing, you can finish with a plan to get it.
+
+![The seven stages of a decision. Options branch at Widen, one reaches Commit, and Return loops back to Frame when a sign calls for a review.](assets/workflow.svg)
+
+| Skill | What to ask next |
+| --- | --- |
+| [judgement-decide](skills/judgement-decide/SKILL.md) | “Continue our website decision. Which objections are still open?” |
+| [judgement-board](skills/judgement-board/SKILL.md) | “Show me the board for our website decision.” |
+| [judgement-look-back](skills/judgement-look-back/SKILL.md) | “We launched six months ago. How did our forecasts hold up?” |
+
+## Keep the record
+
+The agent saves `decision.json` in a dated folder at the root of your project, for example
+`docs/agent-judgement/2026-09-02-heating-system/decision.json`. Resume from that file.
+At review time, the agent asks what happened before showing the original forecasts.
+
+Open [the viewer](assets/board.html) locally and drop in the JSON file. A standalone preview
+embeds the entire record. Review personal details before sharing. Commit the JSON and any
+supporting notes you want to retain. Keep the preview outside the repository or add
+`docs/agent-judgement/**/board.html` to `.gitignore`.
+
+- [Record guide](skills/judgement-decide/references/record.md) and [JSON Schema](schema/decision.schema.json) explain the fields. Compatible 1.x additions are optional. Put custom data in `extensions`.
+- [Starting points](skills/judgement-decide/references/starters.md) cover selecting technology, merging organisations and planning a rollout.
+- [Evidence](skills/judgement-decide/references/evidence.md) and [perspectives](skills/judgement-decide/references/perspectives.md) explain the method and where experts disagree.
+
+## Check the plugin
+
+Run the development checks from the source folder with Node.js 24 or later.
+Using the skills and opening the boards require no separate Node.js installation.
 
 ```sh
 node --test tests/*.test.mjs
 ```
 
-The checks need Node 20 or later. The plugin itself needs nothing.
+The tests check the manifests, local links, schema, examples and board rendering.
+[Earlier smoke tests](tests/results.md) describe which prompts were tried and what remains untested.
 
-## Credits and licence
+## Licence and credits
 
-MIT. See [NOTICE](NOTICE) for the open projects whose ideas it learned from.
+[MIT](LICENSE). See [NOTICE](NOTICE) for the projects that inspired this work.
