@@ -149,9 +149,9 @@ test('the board needs nothing from outside and never writes markup from a record
   const b = read('assets/board.html');
   assert.doesNotMatch(b, /innerHTML|outerHTML|insertAdjacentHTML|document\.write|eval\(/);
   // Only the exact packaged PNG is allowed in the two embedded image slots.
-  const image = 'data:image/png;base64,' + readFileSync(join(root, 'assets/clarity-composer.png')).toString('base64');
+  const image = 'data:image/png;base64,' + readFileSync(join(root, 'assets/sage-composer.png')).toString('base64');
   const favicon = '<link rel="icon" type="image/png" href="' + image + '">';
-  const mark = '<img src="' + image + '" width="56" height="56" alt="">';
+  const mark = '<img src="' + image + '" width="64" height="64" alt="">';
   assert.ok(b.includes(favicon) && b.includes(mark));
   assert.doesNotMatch(b.replace(favicon, '').replace(mark, ''), /<link|@import|src\s*=|url\(/);
   assert.doesNotMatch(b.replaceAll('http://www.w3.org/2000/svg', ''), /https?:\/\//);
