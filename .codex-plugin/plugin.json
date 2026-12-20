@@ -10,7 +10,7 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Agent Judgement",
-    "shortDescription": "Compare options and review your forecasts.",
+    "shortDescription": "Compare options and forecasts",
     "longDescription": "Work through a choice one question at a time. Capture first impressions, weigh evidence and save the decision in JSON. Open the offline board to trace the options and compare forecasts with outcomes.",
     "developerName": "Eric Hartye",
     "category": "Productivity",

@@ -29,6 +29,9 @@ test('the two manifests agree', () => {
   const a = JSON.parse(read('.claude-plugin/plugin.json')), b = JSON.parse(read('.codex-plugin/plugin.json'));
   for (const k of ['name', 'version', 'description', 'license', 'repository']) assert.deepEqual(a[k], b[k], k);
   assert.equal(b.skills, './skills/');
+  for (const field of ['displayName', 'shortDescription']) {
+    assert.ok(b.interface[field].length > 0 && b.interface[field].length <= 30, field);
+  }
 });
 
 test('Codex source install resolves the plugin and matches the README', () => {
