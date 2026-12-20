@@ -6,5 +6,6 @@
   "homepage": "https://github.com/ehartye/agent-judgement",
   "repository": "https://github.com/ehartye/agent-judgement",
   "license": "MIT",
+  "icon": "./assets/clarity.png",
   "keywords": ["decision-making", "judgement", "judgment", "decision-record", "forecasting", "premortem"]
 }

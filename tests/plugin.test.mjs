@@ -31,6 +31,20 @@ test('the two manifests agree', () => {
   assert.equal(b.skills, './skills/');
 });
 
+test('both listings point to the approved square PNG sizes', () => {
+  const claude = JSON.parse(read('.claude-plugin/plugin.json'));
+  const { logo, composerIcon } = JSON.parse(read('.codex-plugin/plugin.json')).interface;
+  assert.equal(claude.icon, logo);
+  for (const [file, side] of [[logo, 512], [composerIcon, 128]]) {
+    assert.match(file, /^\.\/assets\/[a-z-]+\.png$/);
+    const png = readFileSync(join(root, file));
+    assert.equal(png.subarray(0, 8).toString('hex'), '89504e470d0a1a0a');
+    assert.equal(png.readUInt32BE(16), side);
+    assert.equal(png.readUInt32BE(20), side);
+    assert.ok(png.length < 2_000_000);
+  }
+});
+
 test('skills are portable: name matches folder, only name and description, description under 1024', () => {
   for (const s of skills) {
     const text = read(`skills/${s}/SKILL.md`);
@@ -134,7 +148,12 @@ test('the format allows 1.x minor versions and extensions while rejecting 2.0 an
 test('the board needs nothing from outside and never writes markup from a record', () => {
   const b = read('assets/board.html');
   assert.doesNotMatch(b, /innerHTML|outerHTML|insertAdjacentHTML|document\.write|eval\(/);
-  assert.doesNotMatch(b, /<link|@import|src\s*=|url\(/);
+  // Only the exact packaged PNG is allowed in the two embedded image slots.
+  const image = 'data:image/png;base64,' + readFileSync(join(root, 'assets/clarity-composer.png')).toString('base64');
+  const favicon = '<link rel="icon" type="image/png" href="' + image + '">';
+  const mark = '<img src="' + image + '" width="56" height="56" alt="">';
+  assert.ok(b.includes(favicon) && b.includes(mark));
+  assert.doesNotMatch(b.replace(favicon, '').replace(mark, ''), /<link|@import|src\s*=|url\(/);
   assert.doesNotMatch(b.replaceAll('http://www.w3.org/2000/svg', ''), /https?:\/\//);
   assert.equal((b.match(/<script type="application\/json" id="record">null<\/script>/g) || []).length, 1);
 });

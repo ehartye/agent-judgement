@@ -1,0 +1,3110 @@
+{
+  "version": 1,
+  "name": "clarity",
+  "cellWidth": 32,
+  "cellHeight": 32,
+  "grid": {
+    "rows": 1,
+    "cols": 1
+  },
+  "background": {
+    "mode": "transparent"
+  },
+  "pivot": {
+    "x": 16,
+    "y": 31
+  },
+  "palette": [
+    {
+      "name": "black",
+      "color": "#000000"
+    },
+    {
+      "name": "dark-blue",
+      "color": "#1d2b53"
+    },
+    {
+      "name": "dark-purple",
+      "color": "#7e2553"
+    },
+    {
+      "name": "dark-green",
+      "color": "#008751"
+    },
+    {
+      "name": "brown",
+      "color": "#ab5236"
+    },
+    {
+      "name": "dark-grey",
+      "color": "#5f574f"
+    },
+    {
+      "name": "light-grey",
+      "color": "#c2c3c7"
+    },
+    {
+      "name": "white",
+      "color": "#fff1e8"
+    },
+    {
+      "name": "red",
+      "color": "#ff004d"
+    },
+    {
+      "name": "orange",
+      "color": "#ffa300"
+    },
+    {
+      "name": "yellow",
+      "color": "#ffec27"
+    },
+    {
+      "name": "green",
+      "color": "#00e436"
+    },
+    {
+      "name": "blue",
+      "color": "#29adff"
+    },
+    {
+      "name": "lavender",
+      "color": "#83769c"
+    },
+    {
+      "name": "pink",
+      "color": "#ff77a8"
+    },
+    {
+      "name": "light-peach",
+      "color": "#ffccaa"
+    }
+  ],
+  "cells": {
+    "0,0": {
+      "name": "clarity",
+      "reference": null,
+      "shapes": [
+        {
+          "id": "s1",
+          "name": "background",
+          "type": "rect",
+          "params": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 32,
+            "filled": true
+          },
+          "color": "#f8fafa",
+          "zIndex": 0,
+          "visible": true
+        },
+        {
+          "id": "s2",
+          "name": "eye_5_15",
+          "type": "rect",
+          "params": {
+            "x": 15,
+            "y": 5,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#e6b34a",
+          "zIndex": 1,
+          "visible": true
+        },
+        {
+          "id": "s3",
+          "name": "eye_6_14",
+          "type": "rect",
+          "params": {
+            "x": 14,
+            "y": 6,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#e6b34a",
+          "zIndex": 2,
+          "visible": true
+        },
+        {
+          "id": "s4",
+          "name": "eye_6_15",
+          "type": "rect",
+          "params": {
+            "x": 15,
+            "y": 6,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#ffe99a",
+          "zIndex": 3,
+          "visible": true
+        },
+        {
+          "id": "s5",
+          "name": "eye_6_17",
+          "type": "rect",
+          "params": {
+            "x": 17,
+            "y": 6,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#e6b34a",
+          "zIndex": 4,
+          "visible": true
+        },
+        {
+          "id": "s6",
+          "name": "eye_7_8",
+          "type": "rect",
+          "params": {
+            "x": 8,
+            "y": 7,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#24855a",
+          "zIndex": 5,
+          "visible": true
+        },
+        {
+          "id": "s7",
+          "name": "eye_7_15",
+          "type": "rect",
+          "params": {
+            "x": 15,
+            "y": 7,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#e6b34a",
+          "zIndex": 6,
+          "visible": true
+        },
+        {
+          "id": "s8",
+          "name": "eye_7_23",
+          "type": "rect",
+          "params": {
+            "x": 23,
+            "y": 7,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#24855a",
+          "zIndex": 7,
+          "visible": true
+        },
+        {
+          "id": "s9",
+          "name": "eye_8_4",
+          "type": "rect",
+          "params": {
+            "x": 4,
+            "y": 8,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 8,
+          "visible": true
+        },
+        {
+          "id": "s10",
+          "name": "eye_8_9",
+          "type": "rect",
+          "params": {
+            "x": 9,
+            "y": 8,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#5bd3a1",
+          "zIndex": 9,
+          "visible": true
+        },
+        {
+          "id": "s11",
+          "name": "eye_8_22",
+          "type": "rect",
+          "params": {
+            "x": 22,
+            "y": 8,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#5bd3a1",
+          "zIndex": 10,
+          "visible": true
+        },
+        {
+          "id": "s12",
+          "name": "eye_8_27",
+          "type": "rect",
+          "params": {
+            "x": 27,
+            "y": 8,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 11,
+          "visible": true
+        },
+        {
+          "id": "s13",
+          "name": "eye_9_5",
+          "type": "rect",
+          "params": {
+            "x": 5,
+            "y": 9,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 12,
+          "visible": true
+        },
+        {
+          "id": "s14",
+          "name": "eye_9_11",
+          "type": "rect",
+          "params": {
+            "x": 11,
+            "y": 9,
+            "w": 10,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 13,
+          "visible": true
+        },
+        {
+          "id": "s15",
+          "name": "eye_9_26",
+          "type": "rect",
+          "params": {
+            "x": 26,
+            "y": 9,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 14,
+          "visible": true
+        },
+        {
+          "id": "s16",
+          "name": "eye_10_8",
+          "type": "rect",
+          "params": {
+            "x": 8,
+            "y": 10,
+            "w": 3,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 15,
+          "visible": true
+        },
+        {
+          "id": "s17",
+          "name": "eye_10_11",
+          "type": "rect",
+          "params": {
+            "x": 11,
+            "y": 10,
+            "w": 10,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#1c3953",
+          "zIndex": 16,
+          "visible": true
+        },
+        {
+          "id": "s18",
+          "name": "eye_10_21",
+          "type": "rect",
+          "params": {
+            "x": 21,
+            "y": 10,
+            "w": 3,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 17,
+          "visible": true
+        },
+        {
+          "id": "s19",
+          "name": "eye_11_6",
+          "type": "rect",
+          "params": {
+            "x": 6,
+            "y": 11,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 18,
+          "visible": true
+        },
+        {
+          "id": "s20",
+          "name": "eye_11_8",
+          "type": "rect",
+          "params": {
+            "x": 8,
+            "y": 11,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#1c3953",
+          "zIndex": 19,
+          "visible": true
+        },
+        {
+          "id": "s21",
+          "name": "eye_11_10",
+          "type": "rect",
+          "params": {
+            "x": 10,
+            "y": 11,
+            "w": 12,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 20,
+          "visible": true
+        },
+        {
+          "id": "s22",
+          "name": "eye_11_22",
+          "type": "rect",
+          "params": {
+            "x": 22,
+            "y": 11,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#1c3953",
+          "zIndex": 21,
+          "visible": true
+        },
+        {
+          "id": "s23",
+          "name": "eye_11_24",
+          "type": "rect",
+          "params": {
+            "x": 24,
+            "y": 11,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 22,
+          "visible": true
+        },
+        {
+          "id": "s24",
+          "name": "eye_12_5",
+          "type": "rect",
+          "params": {
+            "x": 5,
+            "y": 12,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 23,
+          "visible": true
+        },
+        {
+          "id": "s25",
+          "name": "eye_12_6",
+          "type": "rect",
+          "params": {
+            "x": 6,
+            "y": 12,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#1c3953",
+          "zIndex": 24,
+          "visible": true
+        },
+        {
+          "id": "s26",
+          "name": "eye_12_8",
+          "type": "rect",
+          "params": {
+            "x": 8,
+            "y": 12,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 25,
+          "visible": true
+        },
+        {
+          "id": "s27",
+          "name": "eye_12_10",
+          "type": "rect",
+          "params": {
+            "x": 10,
+            "y": 12,
+            "w": 12,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#f8fafa",
+          "zIndex": 26,
+          "visible": true
+        },
+        {
+          "id": "s28",
+          "name": "eye_12_22",
+          "type": "rect",
+          "params": {
+            "x": 22,
+            "y": 12,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 27,
+          "visible": true
+        },
+        {
+          "id": "s29",
+          "name": "eye_12_24",
+          "type": "rect",
+          "params": {
+            "x": 24,
+            "y": 12,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#1c3953",
+          "zIndex": 28,
+          "visible": true
+        },
+        {
+          "id": "s30",
+          "name": "eye_12_26",
+          "type": "rect",
+          "params": {
+            "x": 26,
+            "y": 12,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 29,
+          "visible": true
+        },
+        {
+          "id": "s31",
+          "name": "eye_13_4",
+          "type": "rect",
+          "params": {
+            "x": 4,
+            "y": 13,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 30,
+          "visible": true
+        },
+        {
+          "id": "s32",
+          "name": "eye_13_5",
+          "type": "rect",
+          "params": {
+            "x": 5,
+            "y": 13,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#1c3953",
+          "zIndex": 31,
+          "visible": true
+        },
+        {
+          "id": "s33",
+          "name": "eye_13_6",
+          "type": "rect",
+          "params": {
+            "x": 6,
+            "y": 13,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 32,
+          "visible": true
+        },
+        {
+          "id": "s34",
+          "name": "eye_13_8",
+          "type": "rect",
+          "params": {
+            "x": 8,
+            "y": 13,
+            "w": 16,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#f8fafa",
+          "zIndex": 33,
+          "visible": true
+        },
+        {
+          "id": "s35",
+          "name": "eye_13_24",
+          "type": "rect",
+          "params": {
+            "x": 24,
+            "y": 13,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 34,
+          "visible": true
+        },
+        {
+          "id": "s36",
+          "name": "eye_13_26",
+          "type": "rect",
+          "params": {
+            "x": 26,
+            "y": 13,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#1c3953",
+          "zIndex": 35,
+          "visible": true
+        },
+        {
+          "id": "s37",
+          "name": "eye_13_27",
+          "type": "rect",
+          "params": {
+            "x": 27,
+            "y": 13,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 36,
+          "visible": true
+        },
+        {
+          "id": "s38",
+          "name": "eye_14_3",
+          "type": "rect",
+          "params": {
+            "x": 3,
+            "y": 14,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 37,
+          "visible": true
+        },
+        {
+          "id": "s39",
+          "name": "eye_14_4",
+          "type": "rect",
+          "params": {
+            "x": 4,
+            "y": 14,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#1c3953",
+          "zIndex": 38,
+          "visible": true
+        },
+        {
+          "id": "s40",
+          "name": "eye_14_5",
+          "type": "rect",
+          "params": {
+            "x": 5,
+            "y": 14,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 39,
+          "visible": true
+        },
+        {
+          "id": "s41",
+          "name": "eye_14_6",
+          "type": "rect",
+          "params": {
+            "x": 6,
+            "y": 14,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#f8fafa",
+          "zIndex": 40,
+          "visible": true
+        },
+        {
+          "id": "s42",
+          "name": "eye_14_7",
+          "type": "rect",
+          "params": {
+            "x": 7,
+            "y": 14,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#5bd3a1",
+          "zIndex": 41,
+          "visible": true
+        },
+        {
+          "id": "s43",
+          "name": "eye_14_9",
+          "type": "rect",
+          "params": {
+            "x": 9,
+            "y": 14,
+            "w": 14,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#f8fafa",
+          "zIndex": 42,
+          "visible": true
+        },
+        {
+          "id": "s44",
+          "name": "eye_14_23",
+          "type": "rect",
+          "params": {
+            "x": 23,
+            "y": 14,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#5bd3a1",
+          "zIndex": 43,
+          "visible": true
+        },
+        {
+          "id": "s45",
+          "name": "eye_14_25",
+          "type": "rect",
+          "params": {
+            "x": 25,
+            "y": 14,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#f8fafa",
+          "zIndex": 44,
+          "visible": true
+        },
+        {
+          "id": "s46",
+          "name": "eye_14_26",
+          "type": "rect",
+          "params": {
+            "x": 26,
+            "y": 14,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 45,
+          "visible": true
+        },
+        {
+          "id": "s47",
+          "name": "eye_14_27",
+          "type": "rect",
+          "params": {
+            "x": 27,
+            "y": 14,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#1c3953",
+          "zIndex": 46,
+          "visible": true
+        },
+        {
+          "id": "s48",
+          "name": "eye_14_28",
+          "type": "rect",
+          "params": {
+            "x": 28,
+            "y": 14,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 47,
+          "visible": true
+        },
+        {
+          "id": "s49",
+          "name": "eye_15_2",
+          "type": "rect",
+          "params": {
+            "x": 2,
+            "y": 15,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 48,
+          "visible": true
+        },
+        {
+          "id": "s50",
+          "name": "eye_15_3",
+          "type": "rect",
+          "params": {
+            "x": 3,
+            "y": 15,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#1c3953",
+          "zIndex": 49,
+          "visible": true
+        },
+        {
+          "id": "s51",
+          "name": "eye_15_4",
+          "type": "rect",
+          "params": {
+            "x": 4,
+            "y": 15,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 50,
+          "visible": true
+        },
+        {
+          "id": "s52",
+          "name": "eye_15_5",
+          "type": "rect",
+          "params": {
+            "x": 5,
+            "y": 15,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#f8fafa",
+          "zIndex": 51,
+          "visible": true
+        },
+        {
+          "id": "s53",
+          "name": "eye_15_6",
+          "type": "rect",
+          "params": {
+            "x": 6,
+            "y": 15,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#5bd3a1",
+          "zIndex": 52,
+          "visible": true
+        },
+        {
+          "id": "s54",
+          "name": "eye_15_8",
+          "type": "rect",
+          "params": {
+            "x": 8,
+            "y": 15,
+            "w": 16,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#f8fafa",
+          "zIndex": 53,
+          "visible": true
+        },
+        {
+          "id": "s55",
+          "name": "eye_15_24",
+          "type": "rect",
+          "params": {
+            "x": 24,
+            "y": 15,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#5bd3a1",
+          "zIndex": 54,
+          "visible": true
+        },
+        {
+          "id": "s56",
+          "name": "eye_15_26",
+          "type": "rect",
+          "params": {
+            "x": 26,
+            "y": 15,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#f8fafa",
+          "zIndex": 55,
+          "visible": true
+        },
+        {
+          "id": "s57",
+          "name": "eye_15_27",
+          "type": "rect",
+          "params": {
+            "x": 27,
+            "y": 15,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 56,
+          "visible": true
+        },
+        {
+          "id": "s58",
+          "name": "eye_15_28",
+          "type": "rect",
+          "params": {
+            "x": 28,
+            "y": 15,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#1c3953",
+          "zIndex": 57,
+          "visible": true
+        },
+        {
+          "id": "s59",
+          "name": "eye_15_29",
+          "type": "rect",
+          "params": {
+            "x": 29,
+            "y": 15,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 58,
+          "visible": true
+        },
+        {
+          "id": "s60",
+          "name": "eye_16_1",
+          "type": "rect",
+          "params": {
+            "x": 1,
+            "y": 16,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 59,
+          "visible": true
+        },
+        {
+          "id": "s61",
+          "name": "eye_16_2",
+          "type": "rect",
+          "params": {
+            "x": 2,
+            "y": 16,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#1c3953",
+          "zIndex": 60,
+          "visible": true
+        },
+        {
+          "id": "s62",
+          "name": "eye_16_3",
+          "type": "rect",
+          "params": {
+            "x": 3,
+            "y": 16,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 61,
+          "visible": true
+        },
+        {
+          "id": "s63",
+          "name": "eye_16_4",
+          "type": "rect",
+          "params": {
+            "x": 4,
+            "y": 16,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#f8fafa",
+          "zIndex": 62,
+          "visible": true
+        },
+        {
+          "id": "s64",
+          "name": "eye_16_5",
+          "type": "rect",
+          "params": {
+            "x": 5,
+            "y": 16,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#5bd3a1",
+          "zIndex": 63,
+          "visible": true
+        },
+        {
+          "id": "s65",
+          "name": "eye_16_7",
+          "type": "rect",
+          "params": {
+            "x": 7,
+            "y": 16,
+            "w": 18,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#f8fafa",
+          "zIndex": 64,
+          "visible": true
+        },
+        {
+          "id": "s66",
+          "name": "eye_16_25",
+          "type": "rect",
+          "params": {
+            "x": 25,
+            "y": 16,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#5bd3a1",
+          "zIndex": 65,
+          "visible": true
+        },
+        {
+          "id": "s67",
+          "name": "eye_16_27",
+          "type": "rect",
+          "params": {
+            "x": 27,
+            "y": 16,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#f8fafa",
+          "zIndex": 66,
+          "visible": true
+        },
+        {
+          "id": "s68",
+          "name": "eye_16_28",
+          "type": "rect",
+          "params": {
+            "x": 28,
+            "y": 16,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 67,
+          "visible": true
+        },
+        {
+          "id": "s69",
+          "name": "eye_16_29",
+          "type": "rect",
+          "params": {
+            "x": 29,
+            "y": 16,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#1c3953",
+          "zIndex": 68,
+          "visible": true
+        },
+        {
+          "id": "s70",
+          "name": "eye_16_30",
+          "type": "rect",
+          "params": {
+            "x": 30,
+            "y": 16,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 69,
+          "visible": true
+        },
+        {
+          "id": "s71",
+          "name": "eye_17_1",
+          "type": "rect",
+          "params": {
+            "x": 1,
+            "y": 17,
+            "w": 3,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 70,
+          "visible": true
+        },
+        {
+          "id": "s72",
+          "name": "eye_17_4",
+          "type": "rect",
+          "params": {
+            "x": 4,
+            "y": 17,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#5bd3a1",
+          "zIndex": 71,
+          "visible": true
+        },
+        {
+          "id": "s73",
+          "name": "eye_17_6",
+          "type": "rect",
+          "params": {
+            "x": 6,
+            "y": 17,
+            "w": 20,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#f8fafa",
+          "zIndex": 72,
+          "visible": true
+        },
+        {
+          "id": "s74",
+          "name": "eye_17_26",
+          "type": "rect",
+          "params": {
+            "x": 26,
+            "y": 17,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#5bd3a1",
+          "zIndex": 73,
+          "visible": true
+        },
+        {
+          "id": "s75",
+          "name": "eye_17_28",
+          "type": "rect",
+          "params": {
+            "x": 28,
+            "y": 17,
+            "w": 3,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 74,
+          "visible": true
+        },
+        {
+          "id": "s76",
+          "name": "eye_18_2",
+          "type": "rect",
+          "params": {
+            "x": 2,
+            "y": 18,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 75,
+          "visible": true
+        },
+        {
+          "id": "s77",
+          "name": "eye_18_3",
+          "type": "rect",
+          "params": {
+            "x": 3,
+            "y": 18,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#1c3953",
+          "zIndex": 76,
+          "visible": true
+        },
+        {
+          "id": "s78",
+          "name": "eye_18_4",
+          "type": "rect",
+          "params": {
+            "x": 4,
+            "y": 18,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 77,
+          "visible": true
+        },
+        {
+          "id": "s79",
+          "name": "eye_18_5",
+          "type": "rect",
+          "params": {
+            "x": 5,
+            "y": 18,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#5bd3a1",
+          "zIndex": 78,
+          "visible": true
+        },
+        {
+          "id": "s80",
+          "name": "eye_18_6",
+          "type": "rect",
+          "params": {
+            "x": 6,
+            "y": 18,
+            "w": 20,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#f8fafa",
+          "zIndex": 79,
+          "visible": true
+        },
+        {
+          "id": "s81",
+          "name": "eye_18_26",
+          "type": "rect",
+          "params": {
+            "x": 26,
+            "y": 18,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#5bd3a1",
+          "zIndex": 80,
+          "visible": true
+        },
+        {
+          "id": "s82",
+          "name": "eye_18_27",
+          "type": "rect",
+          "params": {
+            "x": 27,
+            "y": 18,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 81,
+          "visible": true
+        },
+        {
+          "id": "s83",
+          "name": "eye_18_28",
+          "type": "rect",
+          "params": {
+            "x": 28,
+            "y": 18,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#1c3953",
+          "zIndex": 82,
+          "visible": true
+        },
+        {
+          "id": "s84",
+          "name": "eye_18_29",
+          "type": "rect",
+          "params": {
+            "x": 29,
+            "y": 18,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 83,
+          "visible": true
+        },
+        {
+          "id": "s85",
+          "name": "eye_19_3",
+          "type": "rect",
+          "params": {
+            "x": 3,
+            "y": 19,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 84,
+          "visible": true
+        },
+        {
+          "id": "s86",
+          "name": "eye_19_4",
+          "type": "rect",
+          "params": {
+            "x": 4,
+            "y": 19,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#1c3953",
+          "zIndex": 85,
+          "visible": true
+        },
+        {
+          "id": "s87",
+          "name": "eye_19_5",
+          "type": "rect",
+          "params": {
+            "x": 5,
+            "y": 19,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 86,
+          "visible": true
+        },
+        {
+          "id": "s88",
+          "name": "eye_19_6",
+          "type": "rect",
+          "params": {
+            "x": 6,
+            "y": 19,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#5bd3a1",
+          "zIndex": 87,
+          "visible": true
+        },
+        {
+          "id": "s89",
+          "name": "eye_19_7",
+          "type": "rect",
+          "params": {
+            "x": 7,
+            "y": 19,
+            "w": 18,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#f8fafa",
+          "zIndex": 88,
+          "visible": true
+        },
+        {
+          "id": "s90",
+          "name": "eye_19_25",
+          "type": "rect",
+          "params": {
+            "x": 25,
+            "y": 19,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#5bd3a1",
+          "zIndex": 89,
+          "visible": true
+        },
+        {
+          "id": "s91",
+          "name": "eye_19_26",
+          "type": "rect",
+          "params": {
+            "x": 26,
+            "y": 19,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 90,
+          "visible": true
+        },
+        {
+          "id": "s92",
+          "name": "eye_19_27",
+          "type": "rect",
+          "params": {
+            "x": 27,
+            "y": 19,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#1c3953",
+          "zIndex": 91,
+          "visible": true
+        },
+        {
+          "id": "s93",
+          "name": "eye_19_28",
+          "type": "rect",
+          "params": {
+            "x": 28,
+            "y": 19,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 92,
+          "visible": true
+        },
+        {
+          "id": "s94",
+          "name": "eye_20_4",
+          "type": "rect",
+          "params": {
+            "x": 4,
+            "y": 20,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 93,
+          "visible": true
+        },
+        {
+          "id": "s95",
+          "name": "eye_20_5",
+          "type": "rect",
+          "params": {
+            "x": 5,
+            "y": 20,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#1c3953",
+          "zIndex": 94,
+          "visible": true
+        },
+        {
+          "id": "s96",
+          "name": "eye_20_6",
+          "type": "rect",
+          "params": {
+            "x": 6,
+            "y": 20,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 95,
+          "visible": true
+        },
+        {
+          "id": "s97",
+          "name": "eye_20_8",
+          "type": "rect",
+          "params": {
+            "x": 8,
+            "y": 20,
+            "w": 16,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#f8fafa",
+          "zIndex": 96,
+          "visible": true
+        },
+        {
+          "id": "s98",
+          "name": "eye_20_24",
+          "type": "rect",
+          "params": {
+            "x": 24,
+            "y": 20,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 97,
+          "visible": true
+        },
+        {
+          "id": "s99",
+          "name": "eye_20_26",
+          "type": "rect",
+          "params": {
+            "x": 26,
+            "y": 20,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#1c3953",
+          "zIndex": 98,
+          "visible": true
+        },
+        {
+          "id": "s100",
+          "name": "eye_20_27",
+          "type": "rect",
+          "params": {
+            "x": 27,
+            "y": 20,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 99,
+          "visible": true
+        },
+        {
+          "id": "s101",
+          "name": "eye_21_5",
+          "type": "rect",
+          "params": {
+            "x": 5,
+            "y": 21,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 100,
+          "visible": true
+        },
+        {
+          "id": "s102",
+          "name": "eye_21_6",
+          "type": "rect",
+          "params": {
+            "x": 6,
+            "y": 21,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#1c3953",
+          "zIndex": 101,
+          "visible": true
+        },
+        {
+          "id": "s103",
+          "name": "eye_21_8",
+          "type": "rect",
+          "params": {
+            "x": 8,
+            "y": 21,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 102,
+          "visible": true
+        },
+        {
+          "id": "s104",
+          "name": "eye_21_10",
+          "type": "rect",
+          "params": {
+            "x": 10,
+            "y": 21,
+            "w": 12,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#5bd3a1",
+          "zIndex": 103,
+          "visible": true
+        },
+        {
+          "id": "s105",
+          "name": "eye_21_22",
+          "type": "rect",
+          "params": {
+            "x": 22,
+            "y": 21,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 104,
+          "visible": true
+        },
+        {
+          "id": "s106",
+          "name": "eye_21_24",
+          "type": "rect",
+          "params": {
+            "x": 24,
+            "y": 21,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#1c3953",
+          "zIndex": 105,
+          "visible": true
+        },
+        {
+          "id": "s107",
+          "name": "eye_21_26",
+          "type": "rect",
+          "params": {
+            "x": 26,
+            "y": 21,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 106,
+          "visible": true
+        },
+        {
+          "id": "s108",
+          "name": "eye_22_6",
+          "type": "rect",
+          "params": {
+            "x": 6,
+            "y": 22,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 107,
+          "visible": true
+        },
+        {
+          "id": "s109",
+          "name": "eye_22_8",
+          "type": "rect",
+          "params": {
+            "x": 8,
+            "y": 22,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#1c3953",
+          "zIndex": 108,
+          "visible": true
+        },
+        {
+          "id": "s110",
+          "name": "eye_22_10",
+          "type": "rect",
+          "params": {
+            "x": 10,
+            "y": 22,
+            "w": 12,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 109,
+          "visible": true
+        },
+        {
+          "id": "s111",
+          "name": "eye_22_22",
+          "type": "rect",
+          "params": {
+            "x": 22,
+            "y": 22,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#1c3953",
+          "zIndex": 110,
+          "visible": true
+        },
+        {
+          "id": "s112",
+          "name": "eye_22_24",
+          "type": "rect",
+          "params": {
+            "x": 24,
+            "y": 22,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 111,
+          "visible": true
+        },
+        {
+          "id": "s113",
+          "name": "eye_23_8",
+          "type": "rect",
+          "params": {
+            "x": 8,
+            "y": 23,
+            "w": 3,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 112,
+          "visible": true
+        },
+        {
+          "id": "s114",
+          "name": "eye_23_11",
+          "type": "rect",
+          "params": {
+            "x": 11,
+            "y": 23,
+            "w": 10,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#1c3953",
+          "zIndex": 113,
+          "visible": true
+        },
+        {
+          "id": "s115",
+          "name": "eye_23_21",
+          "type": "rect",
+          "params": {
+            "x": 21,
+            "y": 23,
+            "w": 3,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 114,
+          "visible": true
+        },
+        {
+          "id": "s116",
+          "name": "eye_24_11",
+          "type": "rect",
+          "params": {
+            "x": 11,
+            "y": 24,
+            "w": 10,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 115,
+          "visible": true
+        },
+        {
+          "id": "s117",
+          "name": "eye_25_7",
+          "type": "rect",
+          "params": {
+            "x": 7,
+            "y": 25,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#e6b34a",
+          "zIndex": 116,
+          "visible": true
+        },
+        {
+          "id": "s118",
+          "name": "eye_25_24",
+          "type": "rect",
+          "params": {
+            "x": 24,
+            "y": 25,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#e6b34a",
+          "zIndex": 117,
+          "visible": true
+        },
+        {
+          "id": "s119",
+          "name": "eye_26_6",
+          "type": "rect",
+          "params": {
+            "x": 6,
+            "y": 26,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#e6b34a",
+          "zIndex": 118,
+          "visible": true
+        },
+        {
+          "id": "s120",
+          "name": "eye_26_7",
+          "type": "rect",
+          "params": {
+            "x": 7,
+            "y": 26,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#ffe99a",
+          "zIndex": 119,
+          "visible": true
+        },
+        {
+          "id": "s121",
+          "name": "eye_26_8",
+          "type": "rect",
+          "params": {
+            "x": 8,
+            "y": 26,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#e6b34a",
+          "zIndex": 120,
+          "visible": true
+        },
+        {
+          "id": "s122",
+          "name": "eye_26_23",
+          "type": "rect",
+          "params": {
+            "x": 23,
+            "y": 26,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#e6b34a",
+          "zIndex": 121,
+          "visible": true
+        },
+        {
+          "id": "s123",
+          "name": "eye_26_24",
+          "type": "rect",
+          "params": {
+            "x": 24,
+            "y": 26,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#ffe99a",
+          "zIndex": 122,
+          "visible": true
+        },
+        {
+          "id": "s124",
+          "name": "eye_26_25",
+          "type": "rect",
+          "params": {
+            "x": 25,
+            "y": 26,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#e6b34a",
+          "zIndex": 123,
+          "visible": true
+        },
+        {
+          "id": "s125",
+          "name": "eye_27_7",
+          "type": "rect",
+          "params": {
+            "x": 7,
+            "y": 27,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#e6b34a",
+          "zIndex": 124,
+          "visible": true
+        },
+        {
+          "id": "s126",
+          "name": "eye_27_24",
+          "type": "rect",
+          "params": {
+            "x": 24,
+            "y": 27,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#e6b34a",
+          "zIndex": 125,
+          "visible": true
+        },
+        {
+          "id": "s127",
+          "name": "iris_10_13",
+          "type": "rect",
+          "params": {
+            "x": 13,
+            "y": 10,
+            "w": 6,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 126,
+          "visible": true
+        },
+        {
+          "id": "s128",
+          "name": "iris_11_12",
+          "type": "rect",
+          "params": {
+            "x": 12,
+            "y": 11,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 127,
+          "visible": true
+        },
+        {
+          "id": "s129",
+          "name": "iris_11_14",
+          "type": "rect",
+          "params": {
+            "x": 14,
+            "y": 11,
+            "w": 4,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#24855a",
+          "zIndex": 128,
+          "visible": true
+        },
+        {
+          "id": "s130",
+          "name": "iris_11_18",
+          "type": "rect",
+          "params": {
+            "x": 18,
+            "y": 11,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 129,
+          "visible": true
+        },
+        {
+          "id": "s131",
+          "name": "iris_12_11",
+          "type": "rect",
+          "params": {
+            "x": 11,
+            "y": 12,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 130,
+          "visible": true
+        },
+        {
+          "id": "s132",
+          "name": "iris_12_12",
+          "type": "rect",
+          "params": {
+            "x": 12,
+            "y": 12,
+            "w": 8,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#24855a",
+          "zIndex": 131,
+          "visible": true
+        },
+        {
+          "id": "s133",
+          "name": "iris_12_20",
+          "type": "rect",
+          "params": {
+            "x": 20,
+            "y": 12,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 132,
+          "visible": true
+        },
+        {
+          "id": "s134",
+          "name": "iris_13_10",
+          "type": "rect",
+          "params": {
+            "x": 10,
+            "y": 13,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 133,
+          "visible": true
+        },
+        {
+          "id": "s135",
+          "name": "iris_13_11",
+          "type": "rect",
+          "params": {
+            "x": 11,
+            "y": 13,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#24855a",
+          "zIndex": 134,
+          "visible": true
+        },
+        {
+          "id": "s136",
+          "name": "iris_13_13",
+          "type": "rect",
+          "params": {
+            "x": 13,
+            "y": 13,
+            "w": 6,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 135,
+          "visible": true
+        },
+        {
+          "id": "s137",
+          "name": "iris_13_19",
+          "type": "rect",
+          "params": {
+            "x": 19,
+            "y": 13,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#24855a",
+          "zIndex": 136,
+          "visible": true
+        },
+        {
+          "id": "s138",
+          "name": "iris_13_21",
+          "type": "rect",
+          "params": {
+            "x": 21,
+            "y": 13,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 137,
+          "visible": true
+        },
+        {
+          "id": "s139",
+          "name": "iris_14_9",
+          "type": "rect",
+          "params": {
+            "x": 9,
+            "y": 14,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 138,
+          "visible": true
+        },
+        {
+          "id": "s140",
+          "name": "iris_14_11",
+          "type": "rect",
+          "params": {
+            "x": 11,
+            "y": 14,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#24855a",
+          "zIndex": 139,
+          "visible": true
+        },
+        {
+          "id": "s141",
+          "name": "iris_14_12",
+          "type": "rect",
+          "params": {
+            "x": 12,
+            "y": 14,
+            "w": 8,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 140,
+          "visible": true
+        },
+        {
+          "id": "s142",
+          "name": "iris_14_20",
+          "type": "rect",
+          "params": {
+            "x": 20,
+            "y": 14,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#24855a",
+          "zIndex": 141,
+          "visible": true
+        },
+        {
+          "id": "s143",
+          "name": "iris_14_21",
+          "type": "rect",
+          "params": {
+            "x": 21,
+            "y": 14,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 142,
+          "visible": true
+        },
+        {
+          "id": "s144",
+          "name": "iris_15_9",
+          "type": "rect",
+          "params": {
+            "x": 9,
+            "y": 15,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 143,
+          "visible": true
+        },
+        {
+          "id": "s145",
+          "name": "iris_15_10",
+          "type": "rect",
+          "params": {
+            "x": 10,
+            "y": 15,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#24855a",
+          "zIndex": 144,
+          "visible": true
+        },
+        {
+          "id": "s146",
+          "name": "iris_15_12",
+          "type": "rect",
+          "params": {
+            "x": 12,
+            "y": 15,
+            "w": 8,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 145,
+          "visible": true
+        },
+        {
+          "id": "s147",
+          "name": "iris_15_20",
+          "type": "rect",
+          "params": {
+            "x": 20,
+            "y": 15,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#24855a",
+          "zIndex": 146,
+          "visible": true
+        },
+        {
+          "id": "s148",
+          "name": "iris_15_22",
+          "type": "rect",
+          "params": {
+            "x": 22,
+            "y": 15,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 147,
+          "visible": true
+        },
+        {
+          "id": "s149",
+          "name": "iris_16_9",
+          "type": "rect",
+          "params": {
+            "x": 9,
+            "y": 16,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 148,
+          "visible": true
+        },
+        {
+          "id": "s150",
+          "name": "iris_16_10",
+          "type": "rect",
+          "params": {
+            "x": 10,
+            "y": 16,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#24855a",
+          "zIndex": 149,
+          "visible": true
+        },
+        {
+          "id": "s151",
+          "name": "iris_16_12",
+          "type": "rect",
+          "params": {
+            "x": 12,
+            "y": 16,
+            "w": 8,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 150,
+          "visible": true
+        },
+        {
+          "id": "s152",
+          "name": "iris_16_20",
+          "type": "rect",
+          "params": {
+            "x": 20,
+            "y": 16,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#24855a",
+          "zIndex": 151,
+          "visible": true
+        },
+        {
+          "id": "s153",
+          "name": "iris_16_22",
+          "type": "rect",
+          "params": {
+            "x": 22,
+            "y": 16,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 152,
+          "visible": true
+        },
+        {
+          "id": "s154",
+          "name": "iris_17_9",
+          "type": "rect",
+          "params": {
+            "x": 9,
+            "y": 17,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 153,
+          "visible": true
+        },
+        {
+          "id": "s155",
+          "name": "iris_17_10",
+          "type": "rect",
+          "params": {
+            "x": 10,
+            "y": 17,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#5bd3a1",
+          "zIndex": 154,
+          "visible": true
+        },
+        {
+          "id": "s156",
+          "name": "iris_17_12",
+          "type": "rect",
+          "params": {
+            "x": 12,
+            "y": 17,
+            "w": 8,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 155,
+          "visible": true
+        },
+        {
+          "id": "s157",
+          "name": "iris_17_20",
+          "type": "rect",
+          "params": {
+            "x": 20,
+            "y": 17,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#5bd3a1",
+          "zIndex": 156,
+          "visible": true
+        },
+        {
+          "id": "s158",
+          "name": "iris_17_22",
+          "type": "rect",
+          "params": {
+            "x": 22,
+            "y": 17,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 157,
+          "visible": true
+        },
+        {
+          "id": "s159",
+          "name": "iris_18_9",
+          "type": "rect",
+          "params": {
+            "x": 9,
+            "y": 18,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 158,
+          "visible": true
+        },
+        {
+          "id": "s160",
+          "name": "iris_18_10",
+          "type": "rect",
+          "params": {
+            "x": 10,
+            "y": 18,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#5bd3a1",
+          "zIndex": 159,
+          "visible": true
+        },
+        {
+          "id": "s161",
+          "name": "iris_18_12",
+          "type": "rect",
+          "params": {
+            "x": 12,
+            "y": 18,
+            "w": 8,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 160,
+          "visible": true
+        },
+        {
+          "id": "s162",
+          "name": "iris_18_20",
+          "type": "rect",
+          "params": {
+            "x": 20,
+            "y": 18,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#5bd3a1",
+          "zIndex": 161,
+          "visible": true
+        },
+        {
+          "id": "s163",
+          "name": "iris_18_22",
+          "type": "rect",
+          "params": {
+            "x": 22,
+            "y": 18,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 162,
+          "visible": true
+        },
+        {
+          "id": "s164",
+          "name": "iris_19_9",
+          "type": "rect",
+          "params": {
+            "x": 9,
+            "y": 19,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 163,
+          "visible": true
+        },
+        {
+          "id": "s165",
+          "name": "iris_19_11",
+          "type": "rect",
+          "params": {
+            "x": 11,
+            "y": 19,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#5bd3a1",
+          "zIndex": 164,
+          "visible": true
+        },
+        {
+          "id": "s166",
+          "name": "iris_19_12",
+          "type": "rect",
+          "params": {
+            "x": 12,
+            "y": 19,
+            "w": 8,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 165,
+          "visible": true
+        },
+        {
+          "id": "s167",
+          "name": "iris_19_20",
+          "type": "rect",
+          "params": {
+            "x": 20,
+            "y": 19,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#5bd3a1",
+          "zIndex": 166,
+          "visible": true
+        },
+        {
+          "id": "s168",
+          "name": "iris_19_21",
+          "type": "rect",
+          "params": {
+            "x": 21,
+            "y": 19,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 167,
+          "visible": true
+        },
+        {
+          "id": "s169",
+          "name": "iris_20_10",
+          "type": "rect",
+          "params": {
+            "x": 10,
+            "y": 20,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 168,
+          "visible": true
+        },
+        {
+          "id": "s170",
+          "name": "iris_20_11",
+          "type": "rect",
+          "params": {
+            "x": 11,
+            "y": 20,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#5bd3a1",
+          "zIndex": 169,
+          "visible": true
+        },
+        {
+          "id": "s171",
+          "name": "iris_20_13",
+          "type": "rect",
+          "params": {
+            "x": 13,
+            "y": 20,
+            "w": 6,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 170,
+          "visible": true
+        },
+        {
+          "id": "s172",
+          "name": "iris_20_19",
+          "type": "rect",
+          "params": {
+            "x": 19,
+            "y": 20,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#5bd3a1",
+          "zIndex": 171,
+          "visible": true
+        },
+        {
+          "id": "s173",
+          "name": "iris_20_21",
+          "type": "rect",
+          "params": {
+            "x": 21,
+            "y": 20,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 172,
+          "visible": true
+        },
+        {
+          "id": "s174",
+          "name": "iris_21_11",
+          "type": "rect",
+          "params": {
+            "x": 11,
+            "y": 21,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 173,
+          "visible": true
+        },
+        {
+          "id": "s175",
+          "name": "iris_21_12",
+          "type": "rect",
+          "params": {
+            "x": 12,
+            "y": 21,
+            "w": 8,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#5bd3a1",
+          "zIndex": 174,
+          "visible": true
+        },
+        {
+          "id": "s176",
+          "name": "iris_21_20",
+          "type": "rect",
+          "params": {
+            "x": 20,
+            "y": 21,
+            "w": 1,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 175,
+          "visible": true
+        },
+        {
+          "id": "s177",
+          "name": "iris_22_12",
+          "type": "rect",
+          "params": {
+            "x": 12,
+            "y": 22,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 176,
+          "visible": true
+        },
+        {
+          "id": "s178",
+          "name": "iris_22_14",
+          "type": "rect",
+          "params": {
+            "x": 14,
+            "y": 22,
+            "w": 4,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#5bd3a1",
+          "zIndex": 177,
+          "visible": true
+        },
+        {
+          "id": "s179",
+          "name": "iris_22_18",
+          "type": "rect",
+          "params": {
+            "x": 18,
+            "y": 22,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 178,
+          "visible": true
+        },
+        {
+          "id": "s180",
+          "name": "iris_23_13",
+          "type": "rect",
+          "params": {
+            "x": 13,
+            "y": 23,
+            "w": 6,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#10243a",
+          "zIndex": 179,
+          "visible": true
+        },
+        {
+          "id": "s181",
+          "name": "insight_13_15",
+          "type": "rect",
+          "params": {
+            "x": 15,
+            "y": 13,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#f8fafa",
+          "zIndex": 180,
+          "visible": true
+        },
+        {
+          "id": "s182",
+          "name": "insight_14_15",
+          "type": "rect",
+          "params": {
+            "x": 15,
+            "y": 14,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#f8fafa",
+          "zIndex": 181,
+          "visible": true
+        },
+        {
+          "id": "s183",
+          "name": "insight_15_14",
+          "type": "rect",
+          "params": {
+            "x": 14,
+            "y": 15,
+            "w": 4,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#f8fafa",
+          "zIndex": 182,
+          "visible": true
+        },
+        {
+          "id": "s184",
+          "name": "insight_16_12",
+          "type": "rect",
+          "params": {
+            "x": 12,
+            "y": 16,
+            "w": 8,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#f8fafa",
+          "zIndex": 183,
+          "visible": true
+        },
+        {
+          "id": "s185",
+          "name": "insight_17_12",
+          "type": "rect",
+          "params": {
+            "x": 12,
+            "y": 17,
+            "w": 8,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#f8fafa",
+          "zIndex": 184,
+          "visible": true
+        },
+        {
+          "id": "s186",
+          "name": "insight_18_14",
+          "type": "rect",
+          "params": {
+            "x": 14,
+            "y": 18,
+            "w": 4,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#f8fafa",
+          "zIndex": 185,
+          "visible": true
+        },
+        {
+          "id": "s187",
+          "name": "insight_19_15",
+          "type": "rect",
+          "params": {
+            "x": 15,
+            "y": 19,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#f8fafa",
+          "zIndex": 186,
+          "visible": true
+        },
+        {
+          "id": "s188",
+          "name": "insight_20_15",
+          "type": "rect",
+          "params": {
+            "x": 15,
+            "y": 20,
+            "w": 2,
+            "h": 1,
+            "filled": true
+          },
+          "color": "#f8fafa",
+          "zIndex": 187,
+          "visible": true
+        }
+      ]
+    }
+  },
+  "groups": {},
+  "animationFps": {},
+  "shapeGroups": {
+    "0,0": {
+      "eye": [
+        "eye_5_15",
+        "eye_6_14",
+        "eye_6_15",
+        "eye_6_17",
+        "eye_7_8",
+        "eye_7_15",
+        "eye_7_23",
+        "eye_8_4",
+        "eye_8_9",
+        "eye_8_22",
+        "eye_8_27",
+        "eye_9_5",
+        "eye_9_11",
+        "eye_9_26",
+        "eye_10_8",
+        "eye_10_11",
+        "eye_10_21",
+        "eye_11_6",
+        "eye_11_8",
+        "eye_11_10",
+        "eye_11_22",
+        "eye_11_24",
+        "eye_12_5",
+        "eye_12_6",
+        "eye_12_8",
+        "eye_12_10",
+        "eye_12_22",
+        "eye_12_24",
+        "eye_12_26",
+        "eye_13_4",
+        "eye_13_5",
+        "eye_13_6",
+        "eye_13_8",
+        "eye_13_24",
+        "eye_13_26",
+        "eye_13_27",
+        "eye_14_3",
+        "eye_14_4",
+        "eye_14_5",
+        "eye_14_6",
+        "eye_14_7",
+        "eye_14_9",
+        "eye_14_23",
+        "eye_14_25",
+        "eye_14_26",
+        "eye_14_27",
+        "eye_14_28",
+        "eye_15_2",
+        "eye_15_3",
+        "eye_15_4",
+        "eye_15_5",
+        "eye_15_6",
+        "eye_15_8",
+        "eye_15_24",
+        "eye_15_26",
+        "eye_15_27",
+        "eye_15_28",
+        "eye_15_29",
+        "eye_16_1",
+        "eye_16_2",
+        "eye_16_3",
+        "eye_16_4",
+        "eye_16_5",
+        "eye_16_7",
+        "eye_16_25",
+        "eye_16_27",
+        "eye_16_28",
+        "eye_16_29",
+        "eye_16_30",
+        "eye_17_1",
+        "eye_17_4",
+        "eye_17_6",
+        "eye_17_26",
+        "eye_17_28",
+        "eye_18_2",
+        "eye_18_3",
+        "eye_18_4",
+        "eye_18_5",
+        "eye_18_6",
+        "eye_18_26",
+        "eye_18_27",
+        "eye_18_28",
+        "eye_18_29",
+        "eye_19_3",
+        "eye_19_4",
+        "eye_19_5",
+        "eye_19_6",
+        "eye_19_7",
+        "eye_19_25",
+        "eye_19_26",
+        "eye_19_27",
+        "eye_19_28",
+        "eye_20_4",
+        "eye_20_5",
+        "eye_20_6",
+        "eye_20_8",
+        "eye_20_24",
+        "eye_20_26",
+        "eye_20_27",
+        "eye_21_5",
+        "eye_21_6",
+        "eye_21_8",
+        "eye_21_10",
+        "eye_21_22",
+        "eye_21_24",
+        "eye_21_26",
+        "eye_22_6",
+        "eye_22_8",
+        "eye_22_10",
+        "eye_22_22",
+        "eye_22_24",
+        "eye_23_8",
+        "eye_23_11",
+        "eye_23_21",
+        "eye_24_11",
+        "eye_25_7",
+        "eye_25_24",
+        "eye_26_6",
+        "eye_26_7",
+        "eye_26_8",
+        "eye_26_23",
+        "eye_26_24",
+        "eye_26_25",
+        "eye_27_7",
+        "eye_27_24"
+      ],
+      "insight": [
+        "insight_13_15",
+        "insight_14_15",
+        "insight_15_14",
+        "insight_16_12",
+        "insight_17_12",
+        "insight_18_14",
+        "insight_19_15",
+        "insight_20_15"
+      ],
+      "iris": [
+        "iris_10_13",
+        "iris_11_12",
+        "iris_11_14",
+        "iris_11_18",
+        "iris_12_11",
+        "iris_12_12",
+        "iris_12_20",
+        "iris_13_10",
+        "iris_13_11",
+        "iris_13_13",
+        "iris_13_19",
+        "iris_13_21",
+        "iris_14_9",
+        "iris_14_11",
+        "iris_14_12",
+        "iris_14_20",
+        "iris_14_21",
+        "iris_15_9",
+        "iris_15_10",
+        "iris_15_12",
+        "iris_15_20",
+        "iris_15_22",
+        "iris_16_9",
+        "iris_16_10",
+        "iris_16_12",
+        "iris_16_20",
+        "iris_16_22",
+        "iris_17_9",
+        "iris_17_10",
+        "iris_17_12",
+        "iris_17_20",
+        "iris_17_22",
+        "iris_18_9",
+        "iris_18_10",
+        "iris_18_12",
+        "iris_18_20",
+        "iris_18_22",
+        "iris_19_9",
+        "iris_19_11",
+        "iris_19_12",
+        "iris_19_20",
+        "iris_19_21",
+        "iris_20_10",
+        "iris_20_11",
+        "iris_20_13",
+        "iris_20_19",
+        "iris_20_21",
+        "iris_21_11",
+        "iris_21_12",
+        "iris_21_20",
+        "iris_22_12",
+        "iris_22_14",
+        "iris_22_18",
+        "iris_23_13"
+      ]
+    }
+  }
+}
