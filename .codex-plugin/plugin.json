@@ -15,6 +15,9 @@
     "developerName": "Eric Hartye",
     "category": "Productivity",
     "capabilities": ["Read", "Write"],
+    "logo": "./assets/sage.png",
+    "composerIcon": "./assets/sage-composer.png",
+    "brandColor": "#24855a",
     "websiteURL": "https://github.com/ehartye/agent-judgement",
     "defaultPrompt": ["Help me decide something that matters.", "Look back at a decision we made.", "Show me the board for this decision."]
   }
