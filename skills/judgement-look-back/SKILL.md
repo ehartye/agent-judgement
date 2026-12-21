@@ -52,9 +52,7 @@ look-back.
 If a reopening sign has been seen, ask whether to reopen. If yes, start a new decision with
 judgement-decide whose `whyNow` is that sign.
 For a saved review, update `decision.json` and commit it only when authorized.
-Keep `board.html` uncommitted. To view the updated board, use judgement-board to open it in
-the plugin's `assets/board.html` or regenerate an uncommitted local preview (with
-`docs/agent-judgement/**/board.html` gitignored or written outside tracked folders).
+Use [judgement-board](../judgement-board/SKILL.md) if they want to see the updated board.
 
 With three or more reviewed decisions, offer to compare them: average score, whether they run too
 sure or not sure enough, and the objection that most often came true.

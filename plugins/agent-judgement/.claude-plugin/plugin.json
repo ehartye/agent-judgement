@@ -1,0 +1,20 @@
+{
+  "name": "agent-judgement",
+  "description": "Compare options, record objections and make forecasts together. View a Markdown board and review outcomes using the same JSON decision record.",
+  "version": "0.2.3",
+  "author": {
+    "name": "Eric Hartye"
+  },
+  "homepage": "https://github.com/ehartye/agent-judgement",
+  "repository": "https://github.com/ehartye/agent-judgement",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "decision-making",
+    "judgement",
+    "judgment",
+    "decision-record",
+    "forecasting",
+    "premortem"
+  ]
+}

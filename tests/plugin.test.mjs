@@ -120,11 +120,11 @@ test('every skill keeps its work in the one agreed folder', () => {
   for (const s of skills) assert.ok(read(`skills/${s}/SKILL.md`).includes('docs/agent-judgement/'), s);
 });
 
-test('the seller argument appears once, labelled', () => {
+test('the seller argument appears once per edition, labelled', () => {
   const where = texts.filter((p) => /crucible/i.test(readFileSync(p, 'utf8'))).map(rel);
-  assert.deepEqual(where, ['skills/judgement-decide/references/perspectives.md']);
-  const t = read(where[0]);
-  assert.equal((t.match(/seller's argument/g) || []).length, 1);
+  const path = 'skills/judgement-decide/references/perspectives.md';
+  assert.deepEqual(where.sort(), [`plugins/agent-judgement/${path}`, path]);
+  for (const file of where) assert.equal((read(file).match(/seller's argument/g) || []).length, 1);
 });
 
 test('links inside the repository resolve, and anchors exist', () => {
@@ -134,6 +134,9 @@ test('links inside the repository resolve, and anchors exist', () => {
       if (/^https?:/.test(href)) continue;
       const [path, anchor] = href.split('#');
       const target = path ? resolve(dirname(p), path) : p;
+      if (rel(p).startsWith('plugins/agent-judgement/')) {
+        assert.ok(rel(target).startsWith('plugins/agent-judgement/'), `${rel(p)} escapes its package via ${href}`);
+      }
       assert.ok(existsSync(target), `${rel(p)} -> ${href}`);
       if (anchor) {
         const heads = [...readFileSync(target, 'utf8').matchAll(/^#+ (.+)$/gm)].map((m) => slug(m[1]));
@@ -286,7 +289,8 @@ test('commit and board guidance designate decision.json as committed and keep bo
   const commit = read('skills/judgement-decide/references/commit.md');
   const board = read('skills/judgement-board/SKILL.md');
   assert.match(commit, /decision\.json/);
-  assert.match(commit, /board\.html/);
+  assert.match(commit, /judgement-board\/SKILL\.md/);
+  assert.match(board, /board\.html/);
   assert.match(commit, /gitignore|uncommitted|untracked/i);
   assert.match(board, /decision\.json/);
   assert.match(board, /commit/i);

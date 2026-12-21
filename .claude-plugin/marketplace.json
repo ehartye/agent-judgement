@@ -1,0 +1,11 @@
+{
+  "name": "judgement-community",
+  "description": "Agent Judgement with a Markdown decision board for Claude Code.",
+  "owner": { "name": "Eric Hartye" },
+  "plugins": [
+    {
+      "name": "agent-judgement",
+      "source": "./plugins/agent-judgement"
+    }
+  ]
+}
