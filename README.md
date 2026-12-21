@@ -22,7 +22,7 @@ without installing the plugin.
 ## Install from the Hartye marketplace
 
 Check the [Hartye catalog](https://github.com/ehartye/hartye-claude-plugins) for
-`agent-judgement` version 0.2.2 or later. If it hasn't appeared yet, use the source
+`agent-judgement` version 0.2.3 or later. If it hasn't appeared yet, use the source
 instructions below.
 
 In Claude Code, run
@@ -50,6 +50,14 @@ From the project where you want to keep the decision, load the plugin for this s
 
 ```sh
 claude --plugin-dir "/path/to/agent-judgement-main"
+```
+
+The Claude Directory edition in `plugins/agent-judgement` shows the board as Markdown
+in chat and uses the same JSON records. To install that edition directly from GitHub,
+run this in Claude Code.
+
+```text
+/plugin install agent-judgement --marketplace ehartye/agent-judgement
 ```
 
 ### ChatGPT desktop
@@ -139,7 +147,8 @@ node --test tests/*.test.mjs
 With the corresponding CLIs installed, check the source manifests from that same folder.
 
 ```sh
-claude plugin validate .
+claude plugin validate .claude-plugin/plugin.json
+claude plugin validate .claude-plugin/marketplace.json --strict
 gemini extensions validate .
 agy plugin validate . --json
 ```
@@ -157,6 +166,33 @@ agy plugin validate agent-judgement-antigravity.zip --strict --json
 
 The tests check the manifests, local links, schema, examples and board rendering.
 [Earlier smoke tests](tests/results.md) describe which prompts were tried and what remains untested.
+
+## Claude Directory submission
+
+Select `plugins/agent-judgement` as the plugin folder in the submission form. The repository
+root includes the executable viewer and development files. The directory edition contains
+only the three skills, their references, the decision schema, an example record, the listing
+and license files. Its board works entirely in Markdown.
+
+Edit the directory README and its board skill in that folder. Edit shared files at the
+repository root. After changing shared files, run these commands and commit the updated
+copies with the originals. The sync command leaves unexpected files in place for review.
+The tests reject extra files, stale copies and oversized packages.
+
+```sh
+node scripts/sync-claude-directory.mjs
+node --test tests/*.test.mjs
+claude plugin validate plugins/agent-judgement --profile directory --strict
+```
+
+To export the directory edition from the last commit, run
+
+```sh
+git archive -o agent-judgement-claude.zip HEAD:plugins/agent-judgement
+```
+
+The local CLI runs a subset of Anthropic's checks. Validate the same folder in the
+submission portal before submitting.
 
 ## Licence and credits
 

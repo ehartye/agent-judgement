@@ -3,10 +3,8 @@
 One folder per decision, within the project:
 `docs/agent-judgement/yyyy-mm-dd-judgement-title/`. Its committed work product is `decision.json`,
 plus anything gathered for the decision (such as quotes, sketches or test results) and an optional
-plain Markdown summary. Keep `board.html` uncommitted: open the plugin's
-[board.html](../../../assets/board.html) directly and drop or pick `decision.json`, or generate a
-local preview on demand while gitignoring `docs/agent-judgement/**/board.html` (or writing the
-preview outside tracked folders). The date is `created` and the title is `id`. The folder keeps its
+plain Markdown summary. Use [judgement-board](../../judgement-board/SKILL.md) to view a record.
+Keep generated previews uncommitted. The date is `created` and the title is `id`. The folder keeps its
 name when the decision is reviewed. The format is
 [decision.schema.json](../../../schema/decision.schema.json); a full example is
 [heating-system](../../../examples/heating-system/decision.json). Read the example once before
